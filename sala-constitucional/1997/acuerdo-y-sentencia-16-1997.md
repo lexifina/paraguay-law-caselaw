@@ -1,0 +1,49 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 1997-02-14
+number: "16/1997"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=3009"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Constitucional"
+tipo: "Acuerdo y Sentencia"
+codigo: 3009
+caratula: "ACCION DE INCONSTITUCIONALIIDAD EN EL JUICIO: \"REG. HON. PROF. DEL AB. PATRICIO BARRIOS EN EL EXPEDIENTE: EMILIO LOHMANN S/ SOLICITUD DE MEDIDA PRECAUTORIA\".-----------------------------------------------------------------------------"
+---
+
+# Acuerdo y Sentencia N.º 16/1997 (Sala Constitucional)
+
+ACCION DE INCONSTITUCIONALIIDAD EN EL JUICIO: "REG. HON. PROF. DEL AB. PATRICIO BARRIOS EN EL EXPEDIENTE: EMILIO LOHMANN S/ SOLICITUD DE MEDIDA PRECAUTORIA".-----------------------------------------------------------------------------
+
+ACCION DE INCONSTITUCIONALIIDAD EN EL JUICIO:	"REG.  HON.  PROF.  DEL AB.  PATRICIO BARRIOS EN EL EXPEDIENTE: EMILIO  LOHMANN S/ SOLICITUD DE MEDIDA PRECAUTORIA”.-----------------------------------------------------------------------------
+
+ACUERDO Y SENTENCIA NUMERO: DIEZ Y SEIS
+
+      En Asunción del Paraguay, a los catorce días del mes de febrero del año mil novecientos setenta y siete, estando en la Sala de Acuerdos de la Corte Suprema de Justicia, los Excmos.  Señores Ministros  de la Sala Constitucional, Doctor LUIS LEZCANO CLAUDE, Presidente y Ministros, Doctores: OSCAR PACIELLO CANDIA y RAUL SAPENA BRUGADA, ante mí, el Secretario Autorizante, se trajo al acuerdo el expediente caratulado: “ACCION DE INCONSTITUCIONALIDAD EN EL JUICIO: REG.  HON.  PROF. DEL AB.  PATRICIO BARRIOS, EN EL EXPEDIENTE: EMILIO LOHMANN S/ SOLICITUD DE MEDIDA PRECAUTORIA” a fin de resolver la acción de inconstitucionalidad promovida por el Abog. Darío A. Palacios.--------------------------
+      Previo estudio de los antecedentes del caso, la Corte Suprema de justicia, Sala Constitucional, resolvió plantear y votar la siguiente:---------------------------------------
+
+CUESTION:
+
+      Es procedente la acción de inconstitucionalidad deducida?-------------------------
+      A la cuestión planteada, el Doctor PACIELLO CANDIA dijo: “Que el Abog. Darío A. Palacios, en representación del Sr.  Emilio Lohmann, presenta acción de inconstitucionalidad contra las siguientes resoluciones: A.I. Nº 559 de fecha 11 octubre de 1995, dictado por el Juez de Primera lo Civil y Comercial del Primer Tumo; y A.I .Nº 40 de fecha 19 de 1.996 dictado por el Tribunal de Apelación, Primera Sala de Encarnación, recaídas en el juicio: “REG.  HON.  PROF.  DEL AB. BARRIOS A., EN EL EXPTE.: EMILIO LOHMANN S/ SOLICITUD DE MEDIDA PRECAUTORIA.”-------------------------------------------------------------------------------
+      Que traídas a la vista las actuaciones de que consta el juicio principal, no se aprecia que haya mediado violación de principios o garantías constitucionales o de que los magistrados intervinientes se hayan apartado arbitrariamente de las disposiciones legales que regulan las cuestiones sometidas a su decisión.  En las condiciones expresadas no puede entrar a considerarse como si la acción de inconstitucionalidad funcionara como una tercera instancia.-------------------------------
+      Que siendo así, corresponde el rechazo de la acción intentada, con costas.  Así voto.----------------------------------------------------------------------------------------------
+       A su tumo los Doctores SAPENA BRUGADA Y LEZCANO CLAUDE manifestaron que se adhieren al voto del Ministro preopinante, Doctor PACIELLO CANDIA por los mismos fundamentos.-----------------------------------------------------
+         Con lo que se dio por terminado el acto firmando su SS.EE.,  todo por ante mí, de  que certifico, quedando acordada la sentencia que sigue:---------------------------------------------
+
+Ante mí:
+
+SENTENCIA NÚMERO: 16
+
+Asunción, 14 de febrero de 1997
+
+VISTO: Los méritos del Acuerdo que antecede, la
+
+CORTE SUPREMA DE JUSTICIA
+
+Sala Constitucional
+
+RESUELVE:
+      RECHAZAR, la acción de inconstitucionalidad con costas.-----------------------
+      ANOTAR, registrar y notificar.-------------------------------------------------------
+
+Ante mí:

@@ -1,0 +1,50 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2000-03-15
+number: "78/2000"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=1402"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Constitucional"
+tipo: "Acuerdo y Sentencia"
+codigo: 1402
+materia: "Constitucional"
+tribunal: "CORTE SUPREMA DE JUSTICIA"
+normas: "Constitución, art. 16."
+caratula: "ACCIÓN DE INCONSTITUCIONALIDAD EN EL JUICIO: LUCILA BARRIOS de DÍEZ c/ INSTITUTO DE HIJAS DE MARIA AUXILIADORA EN EL PARAGUAY s/ AMPARO. AÑO: 1999-Nº 236.-"
+---
+
+# Acuerdo y Sentencia N.º 78/2000 (Sala Constitucional)
+
+ACCIÓN DE INCONSTITUCIONALIDAD EN EL JUICIO: LUCILA BARRIOS de DÍEZ c/ INSTITUTO DE HIJAS DE MARIA AUXILIADORA EN EL PARAGUAY s/ AMPARO. AÑO: 1999-Nº 236.-
+
+ACCION DE INCONSTITUCIONALIDAD EN EL JUICIO: “LUCILA BARRIOS DE DIEZ C/ INSTITUTO DE HIJAS DE MARIA AUXILIADORA EN EL PARAGUAY S/ AMPARO”. AÑO: 1999 Nº 236.----------------------------------------------------------------------------
+
+      ACUERDO Y SENTENCIA NUMERO:   SETENTA Y OCHO
+
+      En Asunción del Paraguay, a los    quince  días del 	mes de marzo                                     del año dos mil, estando en la Sala de Acuerdos de la Corte Suprema de Justicia, los Excmos. Señores Ministros de la Sala Constitucional, Doctor, CARLOS FERNANDEZ GADEA Presidente y Ministros, Doctores LUIS LEZCANO CLAUDE y RAUL SAPENA BRUGADA, ante mí, el Secretario autorizante, se trajo al acuerdo el expediente caratulado: ACCION DE INCONSTITUCIONALIDAD EN EL JUICIO: “LUCILA BARRIOS DE DIEZ C/ INSTITUTO DE HIJAS DE MARIA AUXILIADORA EN EL PARAGUAY S/ AMPARO”,  a fin de resolver el recurso de aclaratoria interpuesto por el Abog. Juan Darío Battaglia M.------------------------------------------------------------------------
+      Previo estudio de los antecedentes del caso, la Corte Suprema de Justicia, Sala Constitucional, resolvió plantear y votar la siguiente:-------------------------------------
+
+                            C U E S T I O N:
+
+      ¿Es procedente el recurso de aclaratoria interpuesto?.------------------------------
+      A la cuestión planteada el Doctor SAPENA BRUGADA dijo: El Ab. Juan Darío Battaglia M., se presenta ante esta Corte a interponer recurso de aclaratoria contra el Acuerdo y Sentencia No. 689 de fecha 15 de diciembre de 1999 dictado por la Sala Constitucional de la Corte, que resolvió hacer lugar parcialmente a la acción de inconstitucionalidad deducida por el mismo en representación del Colegio María Auxiliadora, y en consecuencia, declarar la nulidad del Acuerdo y Sentencia No. 11 de fecha 20 de abril de 1999, dictado por el Tribunal de Apelación de Villarrica.------
+      El recurrente manifiesta que la Corte ha incurrido en dos omisiones: 1) la designación del Tribunal de Apelación que habrá de dictar una nueva resolución, y 2) el pronunciamiento sobre las costas.----------------------------------------------------------
+      De la lectura de la resolución objeto del presente recurso surge que, efectivamente, ambos puntos han sido omitidos. En cuanto al primero de ellos, corresponde designar el Tribunal al que deberán ser remitidos estos autos a fin de que se pronuncie sobre los recursos de apelación y nulidad planteados contra la sentencia definitiva dictada en primera instancia ya que, la resolución emanada del Tribunal de Apelación de Villarrica, ha sido declarada nula por arbitraria y violatoria del artículo 16 de la Constitución Nacional. En consecuencia, corresponde ordenar la remisión del expediente al Tribunal de Apelación, Primera Sala, de la Circunscripción Judicial de Caaguazú y San Pedro a los efectos mencionados.---------------------------------------
+      En cuanto a las costas, considero que las mismas deben ser impuestas en el orden causado atendiendo a la forma en que ha sido resuelta la acción planteada ante la Corte. En efecto, la misma ha sido acogida solo parcialmente, es decir, solamente una de las resoluciones impugnadas ha sido declarada inconstitucional.------------------
+      Por tanto, por las consideraciones que anteceden, corresponde hacer lugar al presente recurso de aclaratoria, y en consecuencia, imponer las costas en el orden causado, y remitir estos autos al Tribunal de Apelación, Primera Sala de la Circunscripción Judicial de Caaguazú y San Pedro. Es mi voto.--------------------------
+      A su turno los Doctores LEZCANO CLAUDE y FERNANDEZ GADEA, manifestaron que se adhieren al voto del Ministro preopinante, Doctor SAPENA BRUGADA, por los mismos fundamentos.------------------------------------------------
+	Con lo que se dio por terminado el acto, firmando SS.EE., todo por ante mí, de que certifico, quedando acordada la sentencia que inmediatamente sigue:-
+
+Ante mí:
+
+SENTENCIA NUMERO:    78
+Asunción, 15  de  marzo de 2000
+VISTO: Los méritos del Acuerdo que anteceden, la
+CORTE SUPREMA DE JUSTICIA
+Sala Constitucional
+R E S U E L V E:
+      HACER LUGAR al recurso de aclaratoria interpuesto y en consecuencia remitir estos autos al Tribunal de Apelación, Primera Sala de la Circunscripción Judicial de Caaguazú y San Pedro.-----------------------------------------------------------
+      IMPONER costas en el orden causado.---------------------------------------------
+      ANOTAR, registrar y notificar.------------------------------------------------------
+
+Ante mí:

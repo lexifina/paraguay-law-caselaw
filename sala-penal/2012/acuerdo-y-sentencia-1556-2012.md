@@ -1,0 +1,82 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2012-10-31
+number: "1556/2012"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=25940"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Penal"
+tipo: "Acuerdo y Sentencia"
+codigo: 25940
+materia: "Penal"
+tribunal: "CORTE SUPREMA DE JUSTICIA"
+normas: "Código Procesal Penal, Arts. 261, 388."
+caratula: "EXPEDIENTE: “O. C. F. S/ ESTAFA”"
+---
+
+# Acuerdo y Sentencia N.º 1556/2012 (Sala Penal)
+
+EXPEDIENTE: “O. C. F. S/ ESTAFA”
+
+EXPEDIENTE: “O. C. F. S/ ESTAFA”----------
+
+  ACUERDO Y SENTENCIA NÚMERO: Mil quinientos cincuenta y seis.-
+
+En la Ciudad de Asunción, Capital de la República del Paraguay, a   los treinta y un días      del       mes      de                       Octubre del año Dos Mil Doce, estando reunidos en la Sala de Acuerdos los Excmos. Señores Ministros de la Corte Suprema de Justicia, Sala Penal, Doctores ALICIA  BEATRIZ PUCHETA DE CORREA, LUIS MARIA BENITEZ RIERA Y VICTOR MANUEL NUÑEZ, por ante mi el Secretario autorizante, se trajo el expediente intitulado: “O. C. F. S/ ESTAFA”, a los efectos de resolver la Aclaratoria interpuesto contra el A y S Nº 395 de fecha 29 de Mayo de 2012.--------------
+
+Previo el estudio de los antecedentes del caso, la Corte Suprema de Justicia, Sala Penal, resolvió plantear la siguiente;-
+
+CUESTIÓN:
+
+¿Es procedente la aclaratoria?-----------------------
+
+A fin de resolver la aclaratoria aludida se mantiene el mismo orden de votación establecido en la sentencia contra la cual se dirige el planteamiento: PUCHETA DE CORREA, NUÑEZ Y NUÑEZ.--------------------------------------------------------
+
+A LA CUESTION PLANTEADA, la Doctora  ALICIA PUCHETA DE CORREA dijo: Esta Sala Penal ha dictado el Acuerdo y Sentencia arriba mencionado en la causa ut-supra individualizada. En dicho fallo se resolvió declarar la extinción de la acción penal y el sobreseimiento definitivo del acusado O. C.--------------------------------------------------------
+
+Por el dispositivo interpuesto,  el recurrente y  en el  marco de su  fundamentación, en lo medular, sostiene que la resolución ahora cuestionada no es clara porque no se expidió sobre la costas de este proceso, diciendo que las mismas deben ser impuestas al que se opuso a la extinción.-------------------
+
+Analizando los requisitos objetivos de la actual interposición, se ve que el recurso de aclaratoria fue presentado en plazo, verificándose la notificación al  recurrente, por lo cual el plazo establecido por el artículo 388 del CPC se halla cumplido.  ------------------------------------------------------------
+
+En cuanto a la aclaratoria, la misma tiene por objetivo aclarar una parte oscura, corregir errores materiales o suplir omisiones que no modifique la parte esencial de la resolución.-
+
+Atendiendo a esto, se puede observar que lo pretendido por la parte recurrente puede ser atendido mediante este resorte procesal.  -------------------------------------------------------------
+
+En efecto, en el fallo aludido no se ha expedido sobre las costas de este proceso, por lo que el olvido debe ser subsanado.-
+
+Al respecto, considero que las mismas deben ser impuestas en el orden causado, tal como lo permite la excepción del artículo 261 del CPP, en razón a que la mora
+
+ 
+
+EXPEDIENTE: “O. C. F. S/ ESTAFA”----------
+
+ 
+
+judicial, que afectó a este juicio, debe ser atribuida a un determinado responsable, puesto que la misma puede verse producida por la negligencia de algún administrador de justicia, pero también puede verse incitada y acaecida por la voluntad de las partes.   Es mi voto.   --------------------------------------------
+
+A su turno los Doctores BENITEZ RIERA y NUÑEZ  manifiestan que se adhieren al voto que antecede por los mismos fundamentos.----------------------
+
+Con lo que se dio por terminado el acto firmando S.S.E.E., todo por ante mí de que lo certifico quedando acordada la sentencia que inmediatamente sigue: ------------------------------
+
+SENTENCIA NÚMERO: 1556.-
+
+Asunción, 31 de Octubre del 2012
+
+VISTOS: Los méritos del acuerdo que antecede, la ------------
+
+CORTE SUPREMA DE JUSTICIA
+
+SALA PENAL 
+
+RESUELVE
+
+DECLARAR ADMISIBLE el pedido de aclaratoria interpuesto por contra el A y S Nº 395 de fecha 29 de Mayo de 2012.------
+
+HACER LUGAR a la aclaratoria contra el A y S Nº 395 de fecha 29 de Mayo de 2012, dictado por la Corte Suprema de Justicia, imponiendo las costas en el orden causado.  ------
+
+ANOTAR, notificar y registrar.--------------------------------------
+
+ 
+
+Firmando los Doctores ALICIA  BEATRIZ PUCHETA DE CORREA, LUIS MARIA BENITEZ RIERA Y VICTOR MANUEL NUÑEZ.
+
+Ante mí: Secretaria KARINNA PENONI.

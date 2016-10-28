@@ -1,0 +1,195 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2016-10-28
+number: "1512/2016"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=52322"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Constitucional"
+tipo: "Acuerdo y Sentencia"
+codigo: 52322
+materia: "Constitucional"
+tribunal: "SALA CONSTITUCIONAL"
+caratula: "ACCIÓN DE INCONSTITUCIONALIDAD: \"MARIO FELICIANO TORRES NUÑEZ C/ LOS ARTS. 12 Y 14 DE LA LEY N° 4493/11 Y LA RESOLUCION DGJP N° 1010/2012\". AÑO: 2012 — N° 599."
+---
+
+# Acuerdo y Sentencia N.º 1512/2016 (Sala Constitucional)
+
+ACCIÓN DE INCONSTITUCIONALIDAD: "MARIO FELICIANO TORRES NUÑEZ C/ LOS ARTS. 12 Y 14 DE LA LEY N° 4493/11 Y LA RESOLUCION DGJP N° 1010/2012". AÑO: 2012 — N° 599.
+
+CORTE SUPREMA
+J.STICIA
+
+ACCIÓN DE INCONSTITUCIONALIDAD: "MARIO FELICIANO TORRES NUÑEZ C/ LOS ARTS. 12 Y 14 DE LA LEY N° 4493/11 Y LA RESOLUCION DGJP N° 1010/2012". AÑO: 2012 — N° 599.
+
+DO Y SENTENCIA NÚMERO:'
+
+cto
+
+la Ciudad de Asunción, Capital de la República del Paraguay, a
+
+-e Mi°
+
+días del mes de ocix.)12.1e
+
+del año dos mil dieciséis,
+
+estando en la Sala de Acuerdos de la Corte Suprema de Justicia, los Excmos. Señores
+
+Ministros de la Sala Constitucional, Doctora MIRYAM PEÑA CANDIA, Presidenta y
+
+Doctores GLADYS BAREIRO DE MÓDICA y ANTONIO FRETES, Miembros, ante
+
+mí, el Secretario autorizante, se trajo al acuerdo el expediente caratulado: ACCIÓN DE
+
+INCONSTITUCIONALIDAD: "MARIO FELICIANO TORRES NUÑEZ C/ LOS
+
+ARTS. 12 Y 14 DE LA LEY N° 4493/11 Y LA RESOLUCION DGJP N° 1010/2012", a
+
+fin de resolver la acción de inconstitucionalidad promovida por el Señor Mario Feliciano
+
+Torres Núñez, por sus propios derechos y bajo patrocinio de Abogada.
+
+Previo estudio de los antecedentes del caso, la Corte Suprema de Justicia, Sala
+
+o
+
+Constitucional, resolvió plantear y votar la siguiente:
+
+CUESTION:
+
+¿Es procedente la acción de inconstitucionalidad deducida?.
+
+A la cuestión planteada el Doctor FRETES dijo: El accionante señor MARIO
+
+FELICIANO TORRES NUÑEZ, en ejercicio de sus propios derechos, y bajo patrocinio
+
+de abogado, promueve Acción de Inconstitucionalidad contra Arts. 12 y 14 de la Ley
+
+4493/2011 y contra la Resolución DGJP N° 1010/2012.
+
+Señala el accionante que la ley impugnada viola disposiciones constitucionales
+
+consagradas en el artículo 132 de la Constitución. Además, alega "...la Ley N° 4493, ha
+
+desconocido mis derechos adquiridos, afectando gravemente un patrimonio que constituye
+
+mi propiedad privada, que por imperio del art. 109 de la Constitución Nacional es
+
+inviolable... " (sic).
+
+Ahora bien, es importante traer a colación que la Ley 4493/2011, ha sido
+
+modificada, por la Ley N° 4670/12, específicamente en su Art. 12, quedando redactado de
+
+e
+
+la siguiente forma: "Art. 12: Los componentes de las Fuerzas Públicas que se encuentren en situación de retiro percibirán sus haberes equiparados con el sueldo del que está en
+
+actividad y en correspondencia al grado jerárquico que ostentaba al momento de su retiro,
+
+respetándose los derechos adquiridos en cuanto al haber jubilatorio se refiere y al tiempo
+
+de servicio prestado, ajustándose estrictamente a lo establecido en los decretos y
+
+resoluciones que acordaron el pase a retiro en cada casa".
+
+Habiéndose modificado el Art. 12 de la Ley 4493/2011, esta Sala ha procedido a
+
+librar el oficio N° 920, de fecha 21 de noviembre de 2013, dirigido a la Dirección General
+
+de Jubilaciones y Pensiones del Ministerio de Hacienda, a los efectos de que se sirva
+
+informar si la Ley N° 4670/12, "Que modifica el artículo 12 de la Ley N° 4493/11", le fue
+
+aplicada de oficio por dicha institución al Señor MARIO FELICIANO TORRES
+
+NUÑEZ. En referencia al oficio mencionado, la Dirección General de Jubilaciones y
+
+Pensiones del Ministerio de Hacienda, ha remitido el Informe MH/SSEAF/DGJP/DJHR N°
+
+2253/2013, en el cual se señala lo siguiente: "...lo establecido en la Ley N° 4670/12 "QUE
+
+MODIFICA EL ARTICULO 12 DE LA LEY N° 4493/11 QUE ESTABLECE LOS
+
+MONTOS DE LA ESCALA DE SUELDO BÁ ICO MENSUAL Y OTRAS
+
+REMUNERACIONES DE LOS INTEGRANTES DE S FUERZAS PÚBLICAS", fue
+
+concedido de Oficio por la Dirección General de Jubilaci nes y Pensiones del Ministerio
+
+GLADYS E. miDistra
+
+Dr. A.
+ni Peña Candia
+MINISTRA C.S.J
+Abe, s.rnaltio 1.1.•..cra Seereraiio
+
+NiO FRETES mstro
+
+de Hacienda, al Sr. Mario Feliciano Torres Núñez, según Resolución DGJP-B N° 1.503 "POR LA CUAL SE OTORGA EL BENEFICIO DEL ARTICULADO A EFECTIVOS RETIRADOS DE LA POLICIA NACIONAL", de fecha 08/07/2013, otorgándosele el beneficio del "ARTICULADO", considerando que su decreto de pase a retiro, conte#54101 este beneficio, es decir, se le asignó el sueldo que corresponde al Grado inmediato superior, respetándose así, los derechos adquiridos por los efectivos retirados de' la Fuerzas Públicas (FF.AA y/o FF.PP). por lo que, su asignación ascendió a la suma de '. 7.462.000 (Guaraníes Siete millones Cuatrocientos Sesenta y Dos mil).
+En base al informe transcripto se observa que el agravio sufrido por el accionante ha sido subsanado, a través de la Resolución DG.IP N°. 1503/13, dictada por la Dirección de Jubilaciones y Pensiones de Ministerio de Hacienda, por lo tanto nos encontramos ante un caso en que la alteración de las circunstancias que motivaron la presente acción de inconstitucionalidad, hace que ésta haya perdido toda virtualidad práctica. Esta corte ha sostenido en diversos pronunciamientos que la sentencia "debe sujetarse a la situación vigente en el momento en que se dicta y como que al presente, por las razones expuestas, los supuestos de hecho se han alterado sustancialmente, cualquier pronunciamiento sería un pronunciamiento en abstracto, lo que es vedado ya que esta Corte solamente puede decidir en asuntos de carácter contencioso" (CS, Asunción ,5 de setiembre, 1997, Ac. y Sent. N° 506). Por lo tanto, en base a las consideraciones expuestas, considero que corresponde no hacer lugar a la presente acción. Ordenar el levantamiento de la suspensión de efecto dispuesta por el A.I. N° 2720 de fecha 04 de setiembre de 2012. Es voto.
+A su turno la Doctora BAREIRO DE MÓDICA dijo: El Señor Mario Feliciano Torres Núñez, por sus propios derechos y bajo patrocinio de Abogada, en su calidad de Jubilado de las Fuerzas Armadas de la Nación, promueve acción de inconstitucionalidad contra los Arts. 12 y 14 de la Ley N° 4493/11 y la Resolución DGJP N° 1010/12 dictada por el Ministerio de Hacienda "POR LA CUAL SE DENIEGA EL RECURSO DE RECONSIDERACION PLANTEADO POR EL SEÑOR MARIO FELICIANO TORRES NÚÑEZ CONTRA LA EQUIPARACION PRACTICADA EN CUMPLIMIENTO DE LA LEY N° 4493/11".
+Refiere el accionante que las normas y la resolución administrativa impugnadas atentan de manera manifiesta contra derechos, garantías y principios como la irretroactividad de la ley, la propiedad privada y la supremacía constitucional previstos en los Arts. 14, 109 y 137 de la Constitución Nacional porque le están aplicando en forma retroactiva las disposiciones de la nueva ley y alterando con ello los derechos adquiridos que estaba usufructuando desde el año 2002.
+En atención al caso planteado, y analizando la Resolución DGJP N° 1010/12 impugnada en esta acción, podemos observar que el principal agravio del Señor Mario Feliciano Torres Núñez, gira en tomo a la aplicación del Art. 12 de la Ley N° 4493/11 "QUE ESTABLECE LOS MONTOS DE LA ESCALA DEL SUELDO BÁSICO MENSUAL Y OTRAS REMUNERACIONES DE LOS INTEGRANTES DE LAS FUERZAS PÚBLICAS" por el Ministerio de Hacienda, ya que le redujo considerablemente el monto de la jubilación que venía percibiendo.
+Por otro lado, y en vista a la modificación de dicha norma por la Ley N° 4670/12, esta Sala Constitucional por Nota S.J.I. N° 920 de fecha 21 de noviembre de 2013 solicitó a la Dirección General de Jubilaciones y Pensiones del Ministerio de Hacienda informe sobre si la nueva ley (Ley N° 4670/12) fue aplicada de oficio al Señor Mario Feliciano Torres Núñez.
+En ese sentido, a través del Informe N° 2253 de fecha 20 de diciembre de 2013 la Dirección General de Jubilaciones y Pensiones del Ministerio de Hacienda respondió cuanto sigue: "... lo establecido en la Ley N° 4493/11 "QUE ESTABLECE LOS MONTOS DE LA ESCALA DE SUELDO BÁSICO MENSUAL Y OTRAS REMUNERACIONES DE LOS INTEGRANTES DE LAS FUERZAS PÚBLICAS" fue concedido de Oficio_por la Dirección General de Jubilaciones Pensiones del Ministerio de Hacienda al Sr. ...///...
+
+1
+e
+•
+
+CORTE SUPREMA
+USTICLA
+_.
+
+ACCIÓN DE INCONSTITUCIONALIDAD: "MARIO FELICIANO TORRES NUÑEZ C/ LOS ARTS. 12 Y 14 DE LA LEY N° 4493/11 Y LA RESOLUCION DGJP N° 1010/2012". AÑO: 2012 — N° 599.
+
+-
+Feliciano Torres Núñez se ún Resolución DGJP-B N° 1503 "POR LA CUAL 095 ORGA EL BENEFICIO DEL ARTICULADO A EFECTIVOS RETIRADOS DE LAS FUERZAS ARMADAS DE LA NACIÓN" de fecha 08/07/13, otorgándosele el beneficio del
+TICULADO", considerando que su decreto de pase a retiro, contempló este beneficio,
+a decir, se le asignó el sueldo que corresponde al Grado inmediato superior, respetándose
+así los derechos adquiridos por los efectivos retirados de las Fuerzas Públicas (FF.A.A. y/
+o FF. PP.), por lo que su asignación ascendió a la suma de Gs. 7.462.000 (Guaraníes Siete
+Millones Cuatrocientos Sesenta y Dos Mil)".
+Así las cosas, y considerando que el Ministerio de Hacienda ya procedió a enmendar el agravio principal del Señor Mario Feliciano Torres Núñez corresponde rechazar la acción
+intentada y levantar la suspensión de efectos dispuesta por A.I. N° 2720 de fecha 4 de setiembre de 2012. Es mi voto.
+
+A su turno la Doctora PEÑA CANDIA manifestó que se ,adl 'ere al voto del Ministro preopinante, Doctor FRETES, por los mismos fundamentos.
+
+Con lo que se dio por terminado el acto, firmando SS.EE., tod¿ poj ante mí, de que certifico, quedando a ••)rdada la sentencia que inmediatamente sigue:
+
+(Mintstra
+
+Ante mí:
+
+ella clamp
+IRA C.S.J.
+
+NCIA
+
+,era
+•i O
+O: asta_
+
+Asunción, .9--q d= o c.-1--sce_ de 2.016.-
+
+VISTOS: Los méritos del Acuerdo que anteceden, la
+
+CORTE SUPREMA DE JUSTICIA Sala Constitucional RESUELVE:
+
+NO HACER LUGAR a la acción de inconstitucionalidad promovida'
+
+ORDENAR el levantamiento de la medida de suspensión de /efe tos dispuesta por A.I. N° 2720 de fecha 04 de setiembre de 2012.
+
+ANOTAR, registrar y notificar.
+T. át
+Ministra
+Ante mí:
+
+india
+
+.S.J
+
+Dr.
+
+ETES

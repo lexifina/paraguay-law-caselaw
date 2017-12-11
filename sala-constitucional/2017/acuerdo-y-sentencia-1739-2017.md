@@ -1,0 +1,638 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2017-12-11
+number: "1739/2017"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=60137"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Constitucional"
+tipo: "Acuerdo y Sentencia"
+codigo: 60137
+materia: "Civil y Comercial"
+tribunal: "SALA CONSTITUCIONAL"
+caratula: "CONSULTA CONSTITUCIONAL EN: RECONSTITUCIÓN DEL EXPTE. R.H.P. DEL ABG. ANASTACIO ARGAÑA EN EL JUICIo: \"BANCO NACIONAL DE FOMENTO C/ STA. ISABE AGROINDUSTRIAL GANADERA S.A. S/ r¡scuctóN HIPOTECARIA'. AÑo: 2016 - No 1931.--"
+---
+
+# Acuerdo y Sentencia N.º 1739/2017 (Sala Constitucional)
+
+CONSULTA CONSTITUCIONAL EN: RECONSTITUCIÓN DEL EXPTE. R.H.P. DEL ABG. ANASTACIO ARGAÑA EN EL JUICIo: "BANCO NACIONAL DE FOMENTO C/ STA. ISABE AGROINDUSTRIAL GANADERA S.A. S/ r¡scuctóN HIPOTECARIA'. AÑo: 2016 - No 1931.--
+
+#h'§CSSUOPRfRfTiEE'M""A
+W,,]uDEsJnUScTItCAIA
+¡/
+
+COONNSSUULTLATACOCNOSTNISTTUICTIUOCNIAOLNAL EENN::
+REECCOoNNSsTrITuUcCIIóÓxNDDEELLEEXXPPTTEE.. RR..HH..PP.. DELL AABBGG.. ANASTACIoO¿A.RnGclAÑÑnAEENN EELL JJUUIICCIIoO:: ""BBAANNCCOONNAACCIIOONNAALLDDEE FOMMEENNTTOOCC// STAA..
+IISSAABBEE AAGGRROOIINNDDUUSSTTRRIIAALL GGAANNAADDEERRAASS.AA.. SS//
+rE¡JsEcCuUcCtóIÓNN HIPOoTTEECARIA"'.. AAÑÑOo:: 2001166—- NNo°
+19311..---------
+
+15
+
+ttt{l
+1rO,1pE1A1AL CUj:EE--RR, DDOOYSSENTEENNCCIIAANNUMEROO::
+
+H1-1i
+
+I
+
+65cE,-1.-eIE-czTe;%ErTt ,IOS 4TEi,Ttq
+
+t hhi\s'€dvev€k,
+
+o''.so.dPs 9'P>..JE .[ii' CCiiuuddaadd dee AAsunciióónn,, CCaappiittaall ddee llaaRRepeúpúbblilcicaaddeel lPParaaragguqaayy, a
+
+lo
+
+<- días del mes de
+
+4-YvIbil del año dos mil d i 6
+
+,
+
+uniiddooss en la SSaalla ddee AAcuerdooss de llaa CCoorrtteeSSuupprrema ddee JJuussttiicia, lloss EExxcmmooss..
+
+BAARooRrrEeEessIIRMMROiOinniisDDsttrEroossMdeÓólDDaaIISCSCaalAAalaCyyCooMnMnssItItiRiRttuYYciAoAnMMall,,PPDDEEoÑcÑtAoArreCesCAAAANNNNDTTDIOOIAANN,,IIOaOnFteRmmETTíí,,EEeeSSl ',lSGSeceLLcrAAereDtDtaaYYrriSioSo
+
+autorriizzaannttee,, sse trajo aall aaccuueerrddoo eell eexxppeeddiieennte: CONSSUULLTA CONSSTTIITUCIONAALL ENN::
+
+REELL,CCJOoJUNUISSCITCiIIITITOUOUC::C"iÓ"IBÓBNANANDNDECECLLOOENXXNPPAATTCEE.II.OONR.N.TNHTAA.PPL.L. DDDEELLE
+
+ABBGG.. ANASTACIIOO ARGAÑAA EN
+FFOOM MEENNTTOOCCl/ SSTTAA. .ISISAABBEE
+
+AGROIINNDDUSTRIIAALL GAANNAADDEERRAA S.A. S/ EJECUCIIÓÓNN HIPOTECARIIAA"",, a fiinn de
+
+o
+
+resolvveerr llaa consulta sobre constittuucciioonnaallididaadd rreeaalliizzaaddaappoorr eell Trriibbuunnaall de AAppeellaacciióónn en lo Civill y Coommeerrcciiaall,, Priimmeerraa Salaa de llaa Caappiittaall..---
+
+Previioo estudiioo de los aanntecedenntteess del caso, la CCoorrtee SSuupprreemmaa de JJuussttiicciiaa,, SSaala
+
+Constitucional, resoollvió pllaantteear y vottaar la siguiente:--
+
+CCUUESTTIIOONN::
+
+¿¿EEss iinconstiittuuccioionnaal leell AArrtt.. 29 ddeelalaLLeyeyNN° o2422412/101404"D"De eReRoerodrednenaammiieentoo
+
+Adminiisstrativo y ddee AAddeecuación Fiscal""??.
+
+A la cuestióónn plantteeada la Doctorraa PEÑA CANDIA dijo: Mediiaante A.I. N°" 77996 de
+
+ffeecchhaa2244 dee noviieemmbbrree de 2016 (fs. 60), eell Tribunal de Apellaaciióónn en lo CCiivüil y CCoomeerrcial
+
+Primera Sala de la CCaappiital, resuelvvee remitirr estos autos en conssuullta a la CCoorrte SSuupprema de
+
+JJuusstticia, a los efecttooss de que la misma declaarree si eell Art. 2299ddeellaa LLeeyy NN°o22442211/122000044"DDee
+
+Reordenamiieennttoo Admiinniissttrraatitvivoa yy ddee AAddeecuaciióónn Fiisscal" es§ o no ccoonnssttiitucional.
+
+Frente aall imperativvoo de aappllicar la ley que rige la mateerria aa lla rreegguullaacciión peettiicionada
+
+por trabaajjos ccuumpliiddooss ante llaa CCá¿mímaarra ccoonsultanttee,, ssuus MMiieemmbbrrooss eessttiiman que eell rreeffeerrido
+
+AArrtt.. 2299 ddeelalaLLeeyyNN.°."22442211/2/2000044qquueebbrraannta llaaggaarraannttííaaccoonnsstitittuucciionaall de llaa iiggualdad, yy,
+
+O
+
+cconsiddeerraannddoo que lIa ddeeccllaarraacciión dee iinconssttituciioonnaalliiddaadd puede producirse ssoollamente eenn eell
+
+sseennoo ddee llaaSSaallaaCCoonnssttiitucioonnaall o ppoorr ddeecciissiión deell pplleno ddee llaaCCoorrttee,, rreemmiitteenn eessttooss aauuttos
+
+ppaarraa qque eessttaa SSaalla ssee eexxppida rressppeecctto dde llaa ccoonnssttiittucionalidad --o nnoo-- ddeell aalluuddiido aarftíícculloo.--
+
+EEll TTrribunal rreeqquuirente plantteea la ccoonssuulta de ccoonnfformidad con lo ddiispuesstto eenn eell
+
+AArt.. 1188iinnciso aa)) ddeell CC..PP..CC..,, qquue eessttaattuuyye qquuee lloss JJuueecceess yy TTrribunales ttienen llaa ffaaccuulltad dde
+
+""rreemmiittiirr eelleexxppeeddiiente aalalaCCoorrteteSSuupprreemmaaddeeJJuustsitciciaia, ,eejejeccuutotorriiaaddaallaapprroovviidencia ddee
+
+aauutos, aa lloosseeffeeccttoos previissttooss por eellaarrttííccuullo 220000 ddeellaaCCoonnssttiittuuciónn,, ssiiemprree que aa s§uu
+juicciioo uunnaaleleyy, ,ddeeccreretotouuotortaradidsipsoposiscicióiónnnnoorrmmaqttiiva pueeddaa sseerrccoonntrtraarriiaa aarereggllaass
+
+ccoonnssttiittucionales...".
+
+DDeell tteexxttoo ddee llaa ddiissppoossiicciión lleeggaall ttrraannssccrriiptaa,, ssee ddeesspprreennddee qquue lloss rreeqquuiissiitos ppaarraa llaa
+
+vviiabbiiliiddaad dee llaaccoonnssuultltaaccoonnssttiittuucciional ssoonn:: 11)) LLaaeejejeccuuttoorriedad ddeellaapprorovviiddeenncciiaa ddee
+
+aauuttooss;; yy,,22))LLaammeennccióiónnppoorreel lrerqequuirireenntteeddeelaladidsipsopsoisciicóiónnnnoormrmaatitivvaa aacceerrccaaddeeccuuyyaa
+
+ccoonnssttiittuucciionalidad ttienee dduuddaa,, aassíí ccoommoo ddeellooss pprreecceeppttooss ccoonnssttiittuucciionaalless qquuee pprresur¡mme ssoonn
+
+vvuulnerados ppoorr aaqquueelllla, eexxpprreessaannddoo ccllaarraammente lloss ffundamentos ddeeddiicchhaadduudda.
+
+DDeebbee sseeññaallarse quee aallvveersrsaarrlalacocnosnusultlatasosbobrerelalacocnosntsituituccioionnaalliidad ddeeuunnaa
+
+ddiissppoossiicciión llegaall aattinenttee a honoorraarriiooss prroof ioonnaaleless, ,nnooeessddaabbleleeexxigigirirrarazzoonnaabblleemmente eell
+
+ccuummppllimmiieennttoo deell pprrimer rreeqquisittoo dee vvilaa ililiiddaaddsseeññaalaladdoommá¿sisaarrrirbibaa-p-prorovviiddeenncciiaa ddee
+
+""aauutoso"' eejejeccuuttoorriiadaa--, dado que la ssoollicit*uÉd e lalarergeuglualacicóiónnddeelolosshhoonnoorarariroiosssseerreessuueelvlvee
+
+tu- I
+
+_.
+
+-k--
+
+M-gvitri-n¡M'y/wtItNaNI:tSsmITt'R¿RAAfauc'sCC'Ja'drtldrifail
+
+ü
+
+Dr.
+
+oo
+
+GGLLAADDYYS§
+
+d¿int,
+AREIR rle MMinlDisitrtra¡
+
+A g..lui
+
+A
+,
+Ps ón Ma nez
+
+oddeccApcEprc.RjpucRobrtddcigcejAucppprfcxEecrguoRfuuR1irroedusaaoot3reusoepnxbeoeeoisrainuooranead3soeesdntmenstccrts7umoenppssprncasonrpdcarrcat7apptettstettcptteastti6toettsuútridaooarlsoncúucai6aoacdúraaúec-cuotrcoascotannc/eabovrai,ntnrudbgiac/artn-uvbm8ibtaoisenpioneatcsstegC8oaeela"tDa,ntEctaleeetrpioialr8lc,atsiaaanC,tssez,ecCisDseE8mrinrCacidi,tooarmeonecaiziac"dámI,arlceoaaeabócnaoedát"soanoadialtlndiqodrtn"aP,abddanoeeniAerónhAictmonnaaqeteniiuArlrplinAáemp.onasilnaoaee)ic,oshsneocesrrs)ueápnldoecsers,aoo.raes,crAeriueutcFoinrsocirsdsetlesetaiitsadaedaFdnlrAeerrnYsesnort.lyanevdúqnssttieqlncmaer.is,einaedoesoepúvisAocsooeilmquetaAaiumenmi2caestpecsiaretncb2glsdteleilbedeTerosngoucaeoorotrqdnte9aeereiensleiou9loecilmetTorosmidcrsaun,nnendteetufilslsitcclcJseiAtetoqalgocsA"á,eílsdbooeracPtoqdeeaaíaáoodeetdtsdíen"ocego,liludntuecsupinocruonslenhauentctmeebcdl,snireeusueetudmeaeotoouiarleanknashtnstóieu.Autmeoeuartaossessllh.olalmorsrlahAloYlmlsoat¡ómoaealoosnocoesttalbita4ercooiula4aoteeorasoaaaaltbslmatueosraylaasoon3ssu6ituaaadeanen6Isbs3lclbllLoldoaaclasnaeLcogbolelabr"lnltihlcgetlatlaesadl°lingeoooeocaecaegddasre,lunnsóestiltsaeuue.maaidngaaróon'eeasz,nsdeimuyucigeYznnddiibni'ygccnagbnmt,oahecnacsdannadleocmncsanaoohdeiuey"tauonlaiNoaeueloltdsauoooscsrtpNcataidn,rptaoaomd:ilpduillnt:Tlámlunlomaanpnlsrteyttadoid,i.enuaeneyoaeaaeciCuTlo"m°sgorpandrghetay"stasoteldhdtlpiEosndtserroeaoadurbrlttoPluadoEaaLd2steinoniiteatiarrlLnqie"Pndanmsrestaeued2trqabrstbobsipYor4.aintqe(nrsrsuaoettypedqrmáelmo4u"nrtootuoirerSaeor2utyoiEdltoemroiaeaemue.to2ddyoSceaatlsdeninl,ambaaoli1enoatnsocacoMses1eMeuENenosliadeaaaldes¡srdcnssct/ucadirect¡sosn1iradrlirlosaehe2tesoecljosuoaertial°neiea'radaeuauá2se.sedciooaanajhaotlscr0fraYsgfscdn"gieu0codycrdcaia1ecaiuccesioilcarcnpc0ldluenhnlgRlcdonhge0cruioromao"scieaalaon5crl1p"tefaiscouaedo4ioefl,oeao4uame.ltltonres.trra5rlo3apaoodiemoiass,rsiceover,aesarsaitmposeoe3m"cvnsAnponnece,5Arrler"osa.tionmsrsqqldlaes5aDoúpsetdalsinolaldgnoPn/espNo"nn'alpaqaulPrsde/ds"lalb9nbndddran,oa9asieeseooaeoseociddbeude,Pomeonecoedsioel9eedemsudnccqsl,iiecqreilepiscuaroólcssoRo,es'leleixloldtecsiesqRua"ssinilioatuoets"óieliisaeneq'egdxnsasiAenlaEaeseegtndsoeeu"esvnsEmD"eaien,n:uatugobifo,,tmrr:AduiaoauatsiivgDdteaaofasonv,dpasatbnlaeevllooaelea,cictddaaabaetr1epltrcaiabtru)ljaaomoeeirocljccmleeddr-'loacmubuerslenmcoeu)oalscctAddef-i,bldmosaieamuleooaodeuspninlndseflnoeenAiloiaiiermgceonailddatnstrusrEtnóinaoieccnstrEáplgtaeidd.láaledridetselrcmílnasáodea.mlacunsíaplnsilonielpaanáa:ssiAnisAiaommQaeuelm0ngndaponltQnrgaeastasiaenoarnansmo"adscusermep"anadruntrsrotuoacliesiTdiumeao'teaadoenoqpettsToemirxeadso-ieleeiafrot..nasxia.eeenoneo-tsntaeetqcosrnefnninluoodnrsaecctuantisdlnmecsn4entde4gdeet'esgnetst;eudsjedeiaerntmcdrPeireossasunt7eaado¡Pu7lsdioraojtnairrda2i2imoiaiereuluintrcdeaicaotcoeán,ssmcmroiel,ánineiaceetneadam))vsrtAntcsnciaranAlcrnnepuirdenrnsiorddparcsnrevtppiporaiioólsdloltilnaoeodatpcnieodaosaóainaigidoraireoooddccerlncsdasitólstiee"odmaeaessolualgrlincecoomespssooeoraPiddeeiiranl"ssciilfslrasciiodirounnglsg(saonnlsioifssoiahschesoiieaFonc5iifFoYodind(ssseeauus5oóoudlsnia.niadnlcamfndanpi0smuispósauooesniiimeayfs0lnndeae.elbeaanijdbnieeudmt%"ldornurfscotlt%etllels:aail4s0jidda"addaoearaiitdll:adaaoYate"sluisaraac.rtataa0acdaeerraeerauYnpaya".apaa"nh.ccyg(gneribcyaaicte(ucrclnEctdóEe.ceEodyodieiislnEiaciucltccauesootiovadccvctaóeitggaanuisnlgrisintimlelusoeellesogrmeaasivilatvqnseuess,suLntaten,teiscsEsoEsLEsEras"eoIeannscotaorednddadooundand't"eoaesYsde.ndussnasttcdedlYocaolosedrdede)a.,ernne,eytNtttdytooemonoea.e.en,saairaaeondLaanetLN-)dtodnmNaemlssmltodld-dN.sadsdoladedldalaYalaeellaeYll-tadstllaoooaouastoa,ay"yloaaoeasa-aososs°sl,
+
+o
+
+slmlllmseeeeeevyyyilsesppemmdsdsuuee.e.aaebb.ds"sdDeDe.eecceessnniiecrrttcrcreaaeuusliislggntntggaauussaabbatatrarallllaaeennnppnccccaetateiííiarrraaaraasspc..toorEiindvvnsoilitesleiettgsulugoticceoisiioosoaqsnsnsuqapqpaeulelcu,,esceestcoeceeo",odnnnrnececducseueeudcndlatetaanrneqoanuapeeuounnlranttouiutosginngsuouulaloaaoltldlrrddqaqaaaaueduddreedjaajuesuecrrccíoídoidnnrrlilcciaiciaecueucacagnginiósaacsctntooaaaannnlnlaasoscocsiisltsitasrratptsoPoese,ass,aleelyYababnnbbaqaqqrqrjuujaouuoeeseellndnadalloaoeaess DdRRdDeeooeessbrrbiieegegeccruurhthtaaAooAll,,sslleeeeFFxnnxuuyttyoonn::nndd"cc"aaSeSemmissi eenenennososttttaahááhllaeeaooyssYrr..dndnCeieinnnengagnaudutdrnnoolauuddrnnreaeatzzEtrEróóasansntttautsusmduduifiiofieoiccsnsietCoCnotfoiienggnsuuspPtatiaaaittlrul"r"aacc(i(iloAlAaanLLpapaEEelelerXXrsmsm.YY.iMisMs,,iiRóRaandodrbrdidiededer.'tuE.uEnTnTsspteePrlarooaaañrrtñtííaaaaaa.mm.d1dii1e9eee9n9nl9loot3t3ooss.
+
+NqPoddcPNqocddasieáua°áseisutssg'stegepto1epe.oto.nu1o5nul3des3e5daes3Ie9inos93iaobn5sEb5tdsE55sloqt/l)nqoe)e/1inl.u1dsmouplm9opre9ipeross9eeeso9ePorll9anln9ralaaoasal,btt,scaIseesibcsaoiccisuoiLcócglóuioILagioaneóaónrseasreygdnntegycdtascaoasaoNopsorlNssPrnsaeona°lsoiensng'ennei1neetnsgtaltí13siíIataealmla3team7brte7ceobrlv6icpPmv6olimo/biolioi1o1inndnndabjna19isaeaijeg9est8detdtsin8oianat8atou8tenmatdneemedcccdsdcaaesioeaie,aooel,tnl— tihnnnEindóhEd-óooaaoosomAsomlnAltnptaodaaipidoraocdrredoetrcatadoa.cd.lorrlryaoraio2áyino2áonips9sieags9pgaieaxidudauddstxdscareetuadeceeuirelrslmeirdAesdadmalAdaecaeaocbeebodnidrlninoóoarnLttiaegengaeiaenlaesanasllLdtdly5dtdcepe5ceeoP0eoioi0Nltsot%Ysleaara%ersyd°sllytlolNedoteaoP2adysesPys"rS4e,lsorSeeosala2eacnaaencll2rar1ulalvuareea4rr/,eevarinsla,22caislstnccdAs1i0adteAcieaooeobo10relbpsrrsltr2pte4lle.meu.ep0usmcps— 3ecr,e3í0e,rod°eníohdr4'nferhi,dfaee-qmediaq,smelpsusesetpuioeaitleloooseeaelaranlnicscereoeclLcauianieogLunbilnlyegbneeeYaeioyaaeiasYrsllorll
+
+o
+
+imlmppoorrtteeSSdideieebelbelEenEnssataattaetdednonoeecrrcsoseoemmlolooossppjeuerersscooennssaaaajljulurrreríeígddguiiucclaalaardrldeoleobsbsehehloiolnittnioiggoraraararrricoicoososnnddueuenanaqppquauareetrlitlciloocususl.alarr,,loloddeebbeehhaacceerreenn pig1paguaruaaraladlrdaeradedddudduececicricorlonalnadsdiscicciociooosnntseeatsass,,sydyedeleel ljhluhejiueccchiichoooi,odde,eenererndeseusdutlrtelaittamrrirmpepeenerndtrodtiodiddooesdsoleo,d,lmemdraealrclpehpucuoehedoddeeedclceooonsnlsotspisttirutouPirifrreousufneinasoainorarnaazalzóelÓenssn
+
+ininteterrvviinnSiiSeeengentgúteeúnssnGaaGrpepreegergocrocirbiirboiiorirBlBaIaaadrdereeetnrntiir:ibibu"uc..ci.ólióalnaniqgqiuguuneaealpdplodaoradrldelqeyquyueleelepspsrereesevsvdéédelebalbaidCidaCoa.onnstsitiutuccióiónnsisgignnifiilcicaaqquueelala leleyydedebbeeoforferececrerigiguuaalelesssosoluluccioionneess ppaarraatotoddoosslolossqquueeseseenecnuceunetnrtarannenenigiugauladldaaddddee
+pcdpcodreoirensvin,vdcisdliiocleciecongiignoooiioonnzozseecscssaqaqyuyrureeceesicrsrpietPcreeccuecuocnocntnstonsoototazadzncdnecaceaitnoantsaora.tarcAasAicss.esi.ier.imm"tratiaissssm(mpB(poeoBaer, asdrqqsodeuounneeneainan,sinso,GlooGlsroeesrqeegupqgoueupoer,euri,iedoeone.de.neIingnneIunsisgetastiuastltiaeutbtausllcebecicslcoieioernccrnceeirueerscnsxuedscnxdetescapteeDnacpcniecDoicriaoneieasnrecs,eesh'cssohoesooe
+
+CConosntsittiutuccioionnaal.l.AADDHHOOCCSS.R.R.L.L. .ppágá.g2.25566).).
+
+EEnneseasammisimsmaalínlíneea,as, esñeañlaalaZZarairnini iquqeueeleclocnocnecpetpotodedeigiugauladladdaddedbeebetotmomarasreseenen sesnetnidtidooamamplpiloio..NNoososloololalaigiguuaaldldaaddaanntetelalaleleyyccoommooeexxpprresa tteexxttuuaallmenttee eellAArrtt.. ....././l/ll..... .
+
+COonRrTEE SSUuPpRnEEMu,At
+oDuEl uJUsSTTlC1Cl-IAA
+
+COONNSSUULLTTAACCOONNSSTTITITUUCCIIOONNAALL EENN::
+RECOoNSSTTIITUUCcIIóÓxNDDEELLEEXXPPTTEE.. RR..HH..PP.. DELL
+AABBGG.. ANNAASSTTAACCTIoO lAnRcG.LAÑÑAl EENN EELL JJUUIICCIIoO::
+""BBAANNCCOO NNAACCIIOONNAALLDDEE FOMMEENNTTOO CC// SSTTAA..
+IISSAABBEE AAGGROIINNDDUUSSTRIIAALL GGAANNAADDEERRAA SS.AA.. SS//
+nEJ¡rEcCuUcCrIóÓxN HIIPPoOTTEECCAARRIIAA"".. AÑÑOo: 22001166 —- NNo°
+1931.----------
+
+o eennlalavvaastsataacaecpecpicóiónnccoonnqquueelalaememplpelaeaBBididaartrtCCamamppooss::""iigguualddaadd
+
+decir, quuee no es sólo la iigualdad ante el legisllaadoorr que sancioonnaa 1la ley, sinnoo
+
+e toda ffoórmmaaciióónn jjuurííddiiccaa (decreto, resoluciióónn,, orrddeennaannzzaa,, etc.). Se extiieennddee,,
+ante la jjuaarilsodsicoocttriióoónssn))ccaaymmccpooomms pdreeenaadcdcetetuu,,aaaccsiiiómniisdsmmeellooEE,,ssllattaaaddeosffe(e(irrgaauapllrddiivavaadadddaaan(tieigguluaaaAllAddadadmd iiaannniiststetetrraayyccieieóónnnntryeye
+
+parrttiiccuulalareress).)....."".. (Zaariinníi,, HHeelliioo Juan,, obrraa ""DDeerreecchhoo Connsstiittuuciioonal", Editoriiaall AAssttrreeaa,, BBss..
+
+AAss:. aaññoo 1992, pá9g.. 3855))..--------LLaass pprreecceeddeenntteess ciittaass docttrriinnaaleless ssuusstteennttaann nnuueessttrraatteessiittuurraa,, eenn eell sentiiddoo ddee qquuee llaa
+garraannttííaa ddee iigguuaallddaadd aannttee lleeyy debbee ser observvaaddaa ttaammbbiiéénn ppoorr eel EEssttaaddoo y sus enttee§s en su
+
+ireellaacciióónn con los partiiccuulalareress,, nno solo eenn eellármímbbititooaaddmmiinniistrativvoo,, sino tambiiéénn en el
+
+¿ámímbbiittoo jjuurriissddiiccccioionnaal.l. CCoonnttrraarriaiammeennteteaa 1loo diicchhoo,, llaa normmaa legaall cuestioonnaaddaa propiciiaa un
+
+o
+
+trato privviilleeggiiaaddoo a favor del Estadoo y en perjuiciioo de los abogados que intervviieenneenn en laass ccaauussaass en laass que aquél eess parte,, ya seaa commoo demandanttee o demandado.
+
+Por los ffundamentooss que anteceddeenn,, se evaccuuaa la presenttee consullttaa en eell sseennttiido
+
+expprreessaaddoo en reiitteerraaddooss ffaallllooss de la Saalla CConstituucciioonnaall de la Corte SSuuprema dee JJuussttiiciiaa,,
+
+que han deecclarado la inconnssttiittuuccioionnaalildiaddadddeellAArrtt.. 2299 deellaa Ley N.°o 22442211/2004, por sseer
+
+viollaatoriioo ddee la garantía constituciioonnaall de llaa iigguuaallddaad consagrada en llooss AArrttss. 46 y 47 ddeelaa
+
+Constituciióónn.. Voto en eessee seennttido.
+
+A ssuuttuurrnnoo eellDDooccttoorr FRETESS dijo: EEll TTribunatl de Apellaaciióónn een lloo Cciivviill y Commeerrcciaial lddee llaa Capittaall,, PPrriimmeeraraSSaalala, ,ppoorrmmeeddioioddeellAA..II..NNo° 79966 de ffecha 244 dde
+
+noviieemmbbrree de 2016 en lloss aauuttooss ccaarraattuladooss ""Reconstiittuucciióónn del Expte. RR.H.P. deell AAbg.
+
+Anastacio AArrggaañfiaa en el jjuuiicciioo: "BBaannccoo Nacional de Fomento cc// SSttaa.. IIssaabbeell AAgroindussttrrial
+
+Ganadera S.A. ss// eejjeeccuucciióón hhipotecariiaa"" remitió estos aauutos aaeesstataMMárxíximimaaIInnssttaanncia,,
+bbaassaaddoo en eell aarrttículo 118 del Código Procesal CCiivvili.l.------
+EEllaartfíccuulloo1l88ddeleCl CódóidgigoodedePrPorcoecdeidmimieienntotossCCivivilileesseestsatbableleccee: : ""Facullttaaddees
+ordenatorriiaass e iinstructorriiaass.. LLoossjjuueecceess y ttrribuunnaalleess podrán, aauunn ssiinnrreeqquueerriimmiieenntto dde
+
+o
+
+partee:: aa) reemmiittiir eell eexxppeeddiiente aa la CCoorrte SSuupprrema de Jussttiicciia, eejjeeccuuttoorriada la prrooviiddeencia
+de aautos, aallooss eeffeecctooss prreeviissttooss por eell aqrrtículo 200 de llaa CCoonnssttiitucióónn,, ssiiemprree que, a0 su
+.jiuuiicciioo,, uunnaalleeyy,,ddeeccrreetotouuootrtaradidsipspoosiscicióiónnnnoorrmmaattiyva pueda sseerrccoonntrtraarriiaq aarreeggllaas
+
+cconstittuucciioonnaaleless"".
+
+LLa nnoorrma eessttaabbllece dos requisiittooss a los eeffectos dee llaa vviiaabbiiliiddaad ddee llaa ccoonnssuullta: eell
+
+pprimero de eelllos rreessuullta eenn llaa oobblligación ddee llaa eejjeeccuuttoorriiedaadd ddee llaa pprroovvidencia qquuee oorrdena
+eellllllaammamienttoo de autos; yy eellsseegguunnddoo --eellmmeeccaanniismo quee aaccttiiva eelleejejerrcciicciioo ddeeeessttaa
+
+ffacultad- l1oo ccoonnssttiituye la dduudda ddeell mmaaggiistrado rressppeecctto ddee llaaccoonnssttiittuucciionaliiddaad ddee aallgguna
+
+ddiissppoossiicciión llegaall aapplliicaabblle aall ccaassoo..-----
+
+EEnn ccuuaanntto aall pprriimer rreeqquuiisito, y eenn lloo qquueehhaacceeaallccaassooeennppaartritcicuullaarreelelevvaaddoo eenn
+
+ccoonnssuullta, tteenneemmos qquee ssee ttrata ddee uunnaa iincidencia ddee rreegguullaacciión ddee hhoonorariiooss pprrofesioonnaalleess,,
+
+ppoor ttaannto eell pprroveído qque ddiispone ttraeerr aa lla vvista llos aauuttos pprriincipales, eeqquuiivvaallee aa ddeecciirr qquue
+eellóórrggaannoo jjuurriissddiicccciionaall iinntteerrvinniieennttee,, una vveezzccuummppliliddoo ddiicchhoorreeqquueerriimmiiento yyssaalvlvoo
+
+ccuuessttioonneess incciiddeennttaaleless pprreevviaiass,, ddiiccttaarráá rreessolluucciióónnssiinn más trráimittees; vale ddeeccirirqquuee
+
+ppoosstteerriior aa eellllo,, ssóólloo rreessttaa eell aaccttoo pprrooceessaall ddeeddeecciissiióónn, ppoorr llooqquueeaanntteeeesstotoccoonnssiiddeerrooqquuee
+
+eell pprriimeerr rreeqquuiissiitto sseeeennccuueennttrraa ccuummpplliiddoo..-----
+EEnnllooqquueehahcaecealaslesgeugnudnodorere• 'sistioto, ,laladudduadadedleTl rTibriubunnaal lsosobbrreelala
+
+ccoonnssttiittuucionaliiddaad ddeell aarrttííccuullo 2299ddeellaaLey 224' 1l/04,, ccoonnssiidero qquueeeellmmiissmmoo sseeeennccuueennttrra
+
+ddeebbiidameennttee fundado conforrmmee se aapprreeccia de lloss ttéérrmmiinos ddeellaauuttooiinntteerrllooccuuttoorrio ppoorreell
+
+,),rt!**#!P Candia
+Wiiryant TelCa.S.J.
+
+t{
+Dr.
+
+GGLLAAD
+
+BARt1RG e MMÓÓDDIICCAA
+IVIDAstra
+
+AAbbo Jul
+
+av
+
+cfe tar
+
+ínneezz
+
+ccuuaal lsseeeelelevvaalalapprerseesennteteccoonnssuultlat,a,ppoorrloloqquuee, ,eennlalassccoonn<dlicicioionneessaappuunntataddaass,,ssooyyddeel lccrritieteriroio
+
+qquueeccoorrLreLraesapscpocoononndnsdesueuletleatvavaeacelcuelueavavarradIadlaaamamaiseiesmssmttauua.d-d.-ioi-o--ssuurrggeeaaccoonnsseeccuueenncciaiaddeellpprorocceessooaacccceessooriroio, ,ccuuaalleess
+e,,Rc"e,scR.loNNeelodelouidle.usoeirer1eesidnriovlivd*jecuoonj.oenuusarnnRastreRraiatmipénirrémcprgtuigceeroriiimeoacnenmccintneocooieetonoenondlAnlsdTeTAPdtsPerrtrlimredrablriiianbñemsunisnuicñtdlciaaitilinsipoaadbpritrbiioosroiioaoaorot"errat"á,aelisd,vatesclecioapovpoarInIoaogrynpgsofpuslieuyfdiiAlacsedaieAlaidscledoridcaearndaoaianccáónedndduilcnaeódoayulysnoecad,dsiscddóe,ieuciineelónchnlgahngoFeaaofaetlFirrólsríóaqtcircqísgrunucaucgaetluelaoían"alelnoeo"qi2oclóuqq92oóqrueun9rguegedsaemdaeanmlnalegooaolorrdacljacaudajiiditfduriatLLoficraosdieisadscedsayadayieelcdiadnNlccNiaiscisooLllpi°Laaponeoo2e2naCyscsy4a4liicool2Nc2Nsinnós1i1oósosn'1°l/nttli00icii11tpct4iu4p22tuoiac5ot5"cd"an1idDó/irDn9t9óríene2atí2neea
+
+NNaaccioionnaEaEllnneenneesesetltleeCCooaarprpddííetetuunnloloddIeII,Ii,daae.rrutatíícrsc,uulyolospsp4r4o66cyeydd44ii7e7ennrrdeedossoppeaeacltiaivvnaaámmliiesesninisstteerr'.-ee-s-s-pp-e-e-c-c-tto-o--aall ppuunnttoo eelleevvaaddo_o aa
+
+cjcuouoinicncsisiouuosltlsat,aeipnpooqrqruuee,ellTeTerllribiEEbususnltnauaadldlotot.enPPna"ea-rmraoagoigusuqaquyauáoyeoeyelylaassrrututísícscueuelnolntoet2es29s9ccdidtieaetadlladaoloselseyeyenNnN"e°el2l2A4A42r2rtlí1tlcOí/cu04ul4oleoes3st3ta"a°bbdldleeeeccelela:a:
+
+""EEnn llooss LLeeyy NNo°
+
+dld1l1ooee55mssm33as5a5snen/e/dgr9drvagv9adiiccdo""iioD,oDo,seseeenpnpAArcrcoudodufamfemaelliqisiqionuniuoniiiiessnearttraalrreaaalsecccdJseieidóódlleoinoe.FsaFaicbnbiaaonaossganogoasncsac,,cildesoisouersuarsryraeyedssdpepperorloolonnEcEscsusausrtbtraaaiialdldiddidodooaora"de"r,d,seaeaesqccccqoouttúnuúneóeeóemhmhciaciaocyaymaaaynoynppaddaaaceectttrmmrtuimuiaamaodnodnoddnoiaaaieanelnnltntpepeossoouourr
+
+rreepprreesseennttaacciióóinoo ,enn ,rrepprr"reesnentataccióiónnddee llaa connttrraappaarrtete, ,sseeaann eenn rreellaacciióónn ddee ddeeppeennddeenncciaia oo
+
+nnáo,, nnoo podrán exceecdJeir del 50% (kcininccuueennttaappoorr ciento) deell mmíínimo legal, haasstaa ccuuyyoo
+
+ridimlmeepilpoEEorsrtsetttae'addddoeoe.b.bQeQerruuááeennddaaaattmemennooeeddrrsiifsfeie"icallaodosdásajujtuealaecLceLeeseysyddNeNe"°llata13R377e66pp//8úú8b8b8llic"i"AcaAarrappanaancrrceaaellrrdedeegeguHHlloaaonrrnololororassarirhoioosnsdoderreaaArrAibioboososggaaaadccdoooossssttyaay
+
+PPrrooccuurrapaPddoooorrressesuus"",p, accorottneneJ,f,boerrmlmPePerraianeecssipttaaiioodidisspeipooIIsgsgiiucucaiaióólldndna"a"d.d--cc-oo-n-n-s-sa-ag'graraddooeennlolossaarrttícícuuloloss4466yy 4477 ddee llaa
+ChChaaoobnnbissitttotiiatntuuntccetiióesónsnddÑNeeaalclcaaiioonRnRaaelelppinúúsbbtilttiiucucyayaees:so"Anrittgígiccuuuaallololees4s6e-nDddeiiglaniiidgdauaaddldyyadddederereelcaacshs oppsee.rrssNNoononoaasssse'.eTTaooaddddmoomssiittlleeoonnss
+
+a
+
+rdliissccrrimimininaaccioionense.s.EEllEEsstatacdloo,rre*moorvueárá llooss oobbssttááccuulolossee iimmppeediirraá lloossffaaccttoorreess qquuee llaass
+
+mimi"nnAcajjuturrnnttsítsticetecnanunuslggllocoannfnoi4o4o77ss-e-l..eraáDsránpeenrcloolacapnossisncggisiideaeaidenrrera.arnLaLdtadíaaasasssssppcrdrcooeomtemlloacaocfiiagio.gfcunanuteaceaostlrdodeqaqraseu¡udLseed. isEcEsselcielslrecEeiEsrmistsmsattitaabiannbdldaeloeoftzozcogcgraraaianioonrrsasssonsobstibiinrzizrnoeaeordriádgáeieusgaasiaugigaltutiuoltaiadatalorddriaisasoddslleooe""s,sss,
+
+hhaabbiittaanntetess ddee llaa Repúbliiccaa:: t1)) llaa iguaallddaaddppaarraa el aQcccesoo a la ijusticia, aa ccuuyyoo eefJebccttoo
+
+aallllaannaarráá llooss oobbssttááccuullooss quuee láa impiiddiieesseenn;; 2) la iguallddaadd anttee las leyes;
+
+'pp44aa)) rrllaaaa
+
+eellaacccceessoo
+iigguuaalltdtaadd
+
+aa llaassffuunncciioonneess públiiccaass no electiivvaass,, ddee oppoorrtunidadeiss en la parttiicciippaacciióónn
+
+sin de
+
+más requisiittooss qquuee los beenneeffiicios de lla
+
+3) llaa iigguuaallddaadd llaa iiddoonneeiiddaadd,, yy nnaatturaalleezzaa', ddee
+
+llooss bbiieenneess mmaatteerriiaalleess y dee la cuulltuurra"' .
+
+shhsiaimmbiiilltataaarrneEenEstsstseetptsaapsrreMdedceceaeaedgglláieiaassenttrnrtRaeaRtieestueu:psrrpa:úa"ú"bm.b.l.l.iaiI1cn)a)tEiieEesnlnoleeAnAeriltrig.gtc.u4r4ia6te6lrediosedeesseloanonlssaCtdteedinaniCggirdnantoaiirdtpaMaoddrMalygyaangdSSandaea,aelrlar,eeeCscCecthoshanotobasssslbtt.e.iiltNecuNeccooie:o:s"nse"TaTelloaoeeddadnnodmocmcssiaaitlssteleoooonnssss
+
+ddiissccrriimmiinnaaccioionneess.. EEll Estado ,rnem*oovrreirdá los obstácullooss e iimppeeddiirrá llos, factorrees qquuee llaass
+
+mmacmntteennggaann oo llaasspprrooppiicciien. LLaapprrootteecccciiooneess qquueeseseesetsatbalbelzeczacannsosborberededseisgiguuaallddaadeess
+iinnjjuussttaasl nnoo sseerrán ccoonssiidtlerraaddaass ciommooffaacctotoreress ddiissccrrimimininaatotoriroisosssininooigiguuaaliltiatariroiso"s.".[.[..4J22))
+
+o
+
+lDdleeeyeytdrtau)eletebebsseegssaeerraringigtíuíauaasasllccppooananrsrsatatiittuolocddiooonssallolleoessss,igsigeuuadaleleedssuecenenqiqguigueualalalalddiaiagdudaddldedeaacddciririjcucuríndsitcaaannccccioiaoansnss,s,iisyyteq!e!ueunneeqqnnuuooeeslslaeae
+
+ppueeddeenn eessttaabblleicceerrpprrivivilieleggioiossqquueeccoonncceeddaannaauunnoosslloo mmiissmmaass cciircunstanciiaats..S3)) Seiggúún Gregoriioo Badeni
+
+quuee see nniieeggaa aa ""......llaa iigualdad
+
+ootrtroossbbaajoiolalass qquuee pprreevvéélala
+
+CCoonnssttiittuucciióónn ssiignifica que la lleeyy dtleebbeeooffrreecceerr iigguuaales ssoolluciioonneess ppaarraa ttooddooss lloossqquueessee
+
+eennccuueennttrraann eenn*igfguialdad dtleeccoonnddiicciiones yyccirirccuunstanciiaass.. AAssiimismo, qquee nnoosseeppuueeddeenn
+
+eesstatabblleecceerr eexxcceeppcciioonneess oo pprritvtilegios qquueerreeccoonozcan aacciieerrtcats ppeerrssoonnaassllooqquuee,,eennigiguuaalleess
+
+cciirrccuunn.ysftaanncciiaass,, ssee ddeesscco(tnnoozzccaa rrespecto ddee oottrraass..."."((BBaaddeenniiGGrreeggoorriioo,, oobhrraa""Inlnsstitittuucciioonneess
+
+cddcoeeonDnDsseieidrdreeeeccrrhahoociiCóCónononndssteeittiuteuecscsitoiatoannCaaClo"l"orArtAteDeD,,HpHpoOoOddCCeemSmS.oRo.Rss.L.Lp.p.,e,eprpcráácigbgi.bi.2rir52q56q6u)u.)e.4e1e))veEEivndindererneenltalteaecmcmióieóennnntatealltlleataemmnanaosorsomrommmaeaetliteidldegoogaaalal
+
+oobbjejettaaddaa,,lelessioionnaallaaggaarraannttííaaccoonnsstiltituucciioonnaall ddeellaaigiguuaaldldaaddaanntteelalaleleyy,,ddeessddeeeel lmmoommeenntoto
+
+qquei,enstrarobblelnlalareredduucciióónnhhaasstatauunn5500%%ddeelolosshohnoonorararriioosspprroofefessioionnaalelessqquueecocorrreessppoonnddee
+
+leieggaallmmeennttee aallAAbbooggaaddo qquueelliittiigueeccoonnEEllEEsstataddooooaalglSuunnooddeelolosseenntetesseennuunncciaiaddooeenneel l
+
+A,¿rti.t.33°"ddeelalaLLeeyyNl°'{"15135535/9/g9g..EEnneefefecctoto,,eel laartr.t.2299ddeelalaLLeeyyNN°"22442211/0/044,,eestsafabblelecceeqquueeeenn
+
+cacasosoddeeqqueu"el,iEsEtsatdaodoo osusuesnetenstefsufeureernecnocnodnedneandaodsosenencocsotastsa,ss,usruesrepsopnosnasbaiblilditaladd
+
+eeccoennóómmicicaáyyppaatrtriimmoonniiaall ppoorrlolosssesrevryiciciiooss pprrooffeessiioonnaalleessddeel laabbooggaaddooddeelalaccoonntrtraappaarrttee,,nnoo
+
+pp-poapoarddarraráráreeegexgucxulecaldearedrlriorloesselhl5ho50on0n%o%ororadarderilieomlss.m.íEníEnissmidmdoeoeclcielriegr,,gaqqalu,ule,hehassiasitlsaaltaassccuccoyuosoystotaiamssimspseopeiromitmretpepdooednnbeeeebnnneanaalbalaabsctsceotoennnnetretrrasrase..e.l/.o/l/os/..s.j.uiueecceess
+
+CCOoRRTrrE
+SSUupPRErmMaA oD'fEuJSUtStTcItCAI.A'
+
+$r 0s
+
+f0
+
+CCOONNSUSLUTALTA CCOONNSSTITTIUTCUICONIOALNAL EENN::
+RREECCoONNSSTTIITTuUcCIÓIÓx NDDEELLEEXXPPTTEE..RR..HH.P.P.. DDEELL AABBGG.. AANNAASSTTAACCTIoO¿A.nRcG¡,AÑÑ¡.AEENNEELL JJUUIICCTIoO:: ""BBAANNCCOONNAACCIOIONNAALLDDEEFFOOMMEENNTTOOCCi/ SSTTAA..
+IISSAABBEEAAGGRROOIINNDDUUSSTTRRIIAALLGGAANNAADDEERRAASS..AA.. SS/I
+BE¡JeEcCuUcCrIóÓNN HHIIPPoOTTEECCAARRTIAA"". . AAÑÑOo:: 2016 —- NNo°
+119311..--------
+
+?7.-u55¡\9'1r
+
+15
+
+'uAppaarr .a resrpeospnosansbailbiidliaddaddedeésétsatadedbeebesesrerele1l 0100%%ppoorrlolosssseerrvviiccios pprrooffeessiioonnaaleless
+
+noXu
+
+hdábboogn el Eetsttaitdoodoo soussuesnetefrste. sC. ocnosnisdiderearammoossququeeeestsotoeessaassí,í,tetenniieenndo eenn ccuueennttaa qquuee
+I tteexxtt' 0• aannoorrmmaa hhaablaa de ,",..,...§stut rreessppoonnssaabbiillididaadd eeconnóómmiiccaa.... ((hhaaccieiennddoo rreeffeerreenncciiaa aa
+
+ingwall-, •yy ssuuss enntteess)),, -...n.nooppotdlrráá eexxcceeddeerr ddeell 5500%% ddeell míínniimmoo lleeggaall,, ......ppaarraa rreegguullaarr llooss
+
+1515"'rarriioossaaccoossttaa ddeell EEstaddoo....,.". s5)) SSii eell EEssttaaddoo,, ccoommooppeerrssonaaijuurrííddiiccaa ddee ddeerreecchhoo ddeebbee
+
+lliittiiggaarr ccoonn unn parrttiiccuullaarr,, lloo deebbee haceerr eenn iigguuaalldad dee ccoonnddiciioonneess ppaarraa oobbtteenneerr eell
+
+rrrreeeescscuouolnltntaoaorircimpipmeieerridneditndiodtoooisusajadu,,dimcmiciaaaillalplpduudeeeedldlededececroeronecnchssthotiitotuurireirrecculualnnamaamarraqdazdozóoónonopspsauaurrarraeersrseettadadbubulccleeiircrcilimlamasiseiecncnoototsso-ttq.aYsYs,d,deeeelllljhuhjueeiiccccihhioooo,,
+
+ddee eenn
+
+ddeentrimimeennlotoddeell ddeerreecchhoo qquuee ccoorreressppoonnddeeaallaa ccoonnttrraappaartreteddeeppeerrccibibtirrllooqquueeppoorr lleeyy llee eess
+
+pdpdrereoobbfifeidedsosoi.oi.onSSnainaleleesmsaabbbaorroggggaooad,,odllsaoasqdquisuepeolisltiiiictgciiigóaónannnllneenoggoaasIslooolalbamjjemeettaeandndteataececosotnantbbrtarlleeacceeeelluEEnssatatadddoeosiygyussauulldsdaaEddneetennsttr,reessiillnnooooss
+
+o
+
+ttaammbbiiéénn eenn rreellaacciióónn ccoonn llooss qquuee lliittigigaann eenn ccaassooss ssiimmiilalareresseenn llaass qquuee no ssoonn ppaarrttee eell EEssttaaddoo o ssuuss eenntteess,, ppuueess,, en eell pprriimmeer casoo ssuus honorarriiooss se veerrán reducidos eenn uunn 5500%%o,,
+
+mmiieennttrraass quuee en el segundoo caassoo ppooddrráánnppeerrcciibbiirr lloo que llaa Ley de Arancel de Honorarriiooss
+
+pprreevvéé pparraa el caso especííJficcaa No cabe dudaa que con la citada normatiivvaa sse essttableeccee uunnaa
+desigguuaallddaaddininjujussÍataeennttrree iigguuaalelesseen igualleess ciirrccuunnsstatancnicaisas.66)) DDiiccee ZZaarriinnii,, qquuee eell concepttoo ddee iguallddaadd ddeebbee ttoommaarrssee eenn ssenttiiddoo aammpplliioo..NNoo ssoolloo llaa iguallddaadd anttee llaa lleeYy
+commoo eexxpprreessa texttuuaallmmeenntete ell artt.. 16, sino en la vasta acepción con quee la eemmpplea BBiidaarnt
+i Cammppooss:: "iigguaallddaaddjuruídríidciac"a.".EEs sdedceicri,r,quqeuenonoesessóslóololalaigiguuaaldldaaddaanntteeeel lleleggiisslladorr
+que ssaanncciiona laa lleeyy,,ssininootatammbbiéiénnaanntetetotoddaafoforrmmaaccióiónnjujurrííddiiccaa(d(decerceretoto, ,reressoolulucciióónn,,
+orddeennaannzzaa,, eettcc..)).. SSe extiieennddee,, aaddeemmááss,, aa lloss oottrross ccaammppooss ddeeaaccttuuaacciión ddeellEEssttaaddoo
+
+(iguallddaadd anttee la Administrraacciióónn y ante laa ijuurrisisddicicccióiónn)) y comprreennddee,, asimiissmmoo,, la eessffeerraa
+priivvaada (iguallddad anttee yy eenntrtreeppaarrticullaarreess))... " (QZ,aarrini, Helio Juan, oobbrraa""DDeerreecchhoo
+
+Constituucciioonnaal"l", , Editoriiaall Astrea, BBs. As. Año 1199992, pátigg..338855))..77)) LLaasscciittaqss ddooccttrriinarias
+
+ssoossttiieenneenn nuestrqa tesiturraa en el seenntido de que la garantía de iigualdad ante llaa lleeyy,, ddeebbee
+
+sseerr oobbsseerrvada tambbiiéénn ppor eell Estaddoo yy ssuusseenntteess eennssuurreellaacciión ccoonnllooss ppaarrticularreess, nnoo
+
+ssoollo eenn eell áámmbbiito aaddmminiiiisstratiivvo ssiino ttammbbiién eenn eell áámmbbito jjuurriissddiicccciioonnaall.. SSiinn eemmbbaarggoo,, lla
+
+o
+
+nnoorrma lleeggaall ccuueessttiionadqa propicia un ttrato priivviilleegiiaado aaffaavor ddeell EEssttado eenn ppeerrjjuuiicciioo ddee loloss Abogáaddooss qquee iintervienen eennllaass ccausaqs que aaqquueell ees parrttee, ya sseeaa ccoomo ddeemmaannddaannttee oo ddeemmaannddaido. ((AÁcuerdo yy SseenntteenncciaiaN°" 1133880 ddeell22 dde nnoovviembre dde 22000066))"".. ((SsIICC))..----------
+
+EEnn ttaalleesscciirrcunsttaanncciiaass y hhabiénnddoossee ppllaannteteaaddooeenn ell cassoo qquee nnoossooccuuppaauunnaa
+
+ssiittuacióónn simiillaarr aa la rressuuelttaa por eell AAcuerdoo yy SSeenntteennciaa No° 113380 ddeeffeecchhaa 2222ddee
+
+nnoovviembre ddee 22000066 yyeennccoonnccoorrddaanncciiaaccoonneellccrrititeerriiooddeellMMiinniisstteerriioo PPúúbbliliccoo,, ccoorrrreessppoonnddee
+
+tteenneerr ppoorreevvaaccuuaadda llaaccoonnssuullta rreeaallizaddaa por eell TTrribunal dee AApelaciióónn en lloo CCiivviill yy
+
+CCoommeericciiaall ddee llaa CCaappiittaall, PPrriimera SSaallaa,, ccoonncclluyendo que eell aarrttiíccuullo 2299ddeellaalleeyy 22.4.42211//04
+
+"g"gDDaarereaaRnnRteíeoaorrdcdeoennnasamtmiittiuiuecnciotiiooonnaAaldldmdeieinnlialisasttririagagtutuiivavaolodldayyadddceecooAnAnsdasegacrguaraadaccadiióaenneFnlioslocsaaslal"a¡rtrríteecíscusuuulollltsoas4vü4i6oo6llayayto44rii77oo
+
+ddee llaa
+ddeellaa
+
+CCoonnsstitittuucciión. EESS MMII VVOTO.
+
+AAssuuttuurrnnoollaaDDooccttoorraa BBAARREEIIRO DDEEMMÓÓDDIICA ddijijoo::1l)) EEllTTrriibbuunnaallddeeAAppeellaacciión eennloloCCivivililyyCCoommeerrcciiaall, PPrriimmeerraaSSaallaa,,ddiissppuso rremitir por AA.I. N°o779966ddeeffeecchhaa2244ddee
+nnoovviieemmbbrreeddee22001166,, eessttoossaauuttooss eennccoonnssuullttaa aallaaCCoorrttee SSuupprreemmaaddeeJJuusstitciciiaa,,aalloosseeffeeccttoossddee
+eexxppediirrssee con rellaacciióónnaal Art. 2299ddee1I. LeLyeyNN° o2.422.412/101404""DDeeReRoerodrdeennaammiieenntto
+AAddmmiinistrraattiivvoo y DDe Adecuaciióónn Fiisscal", si 1 mmiissmmoo eessoonnooccoonnsstittiutucciioonnaall yyaappliliccaabblleeaall
+pprreesseenntteeccaassoo.. EEllTTrriibbuunnaall rrecaalliíza llaa cciitada cco0 susultlataddeeccoonnfoforrmmiiddaadd ccoonnloloddisisppuueesstotoeenneell
+
+AArrtt..1l88inincc..aa))ddeel lCC.P.P.C.C.
+
+lca ül
+f
+
+A c.3
+
+D¡AI{f o
+
+t,
+
+sL.
+
+¡ ¡t?Vfi
+
+io
+
+coStáan«aiaeln,rvdScrortaSoaCddcneiacoCMnodSclCCvroiutrolrevrtn.eubrooeeaavrcot¿rueotorsueteeeapiriaro"olrooezíímiutlsntrlsaiaaabnntpmzlbmrlraccir*aííco",nxrnnenCianoidtsbecgocccm,uostruondieucuCur*tgisiedreesramusmtutiuaeneuttesncmngioareto;ólalarttasertinrtbótólocaalomt,r2cntaiiel.eiorboaaniaeinra2oeodatSuuitreyoertnnrdl2it,2aius)seilsneedlsnuaclnoloue"pacran.iu2lvoie)c52sectda.goelesr15coatSllceosfgni0rcaci1"aposen0deópcieeiSsiApennp"gec0ios)aAaInieeniooieea,n)sr0uóengpoo.oíspmpiulsosnuanssrtsJnesydblpemseLre,nutdnatetPeodLynouduebJedtatu,realomutt.idrdrasrlree."lase.erudoearoterdei;aiuls,luacqtreaeúcaotr.l2eilpoasintb2qaldisrcaataaitsardY.miblmlpadautaslrnnn6rióYareteocá6lCóaireaauecCdsieessCeiideaeslCi0blai,rescrr"en0lecCaooissoccelrerbcauom,ooCCeeucs,uoaasoseiynoCm,na,o,¡aa,InyueoNas,ognacndnun,lcpfanornnyctutdiiNadJfaoardolct,iodnoirloosrsrupoosaslnsoaodusoontuectc.Crsiitaesestnis2doitscCtttstoercCgs¡nsniosistdsu:eniioocitiicágtjuteo)ttp,teura:rtiteuupietnenurlriruicl,ueonreittruaitvsou'antrertiseuled"rsccouescaSece1eonrccalurtrfi1cuitasqs11itricubt-iemsieqtaacsdssimttnóuirlli,ícrajlial9bapepliioóaó)edtuo9:cpimuitdricóczu:riainpadcoo9uernóeir"sznnieóernri9dseiaaccitneSeer,iódroitcieda2nrceaqdteaunSa,cnio,re2ól"neiemáseóniitd.i"lurn)aee"qtalNut"ol,nor.aaam).lnóelst,inadenio.aleenNro.pavoaálu,aeslovi.dsnerpseFa,araehslaorFaroairlreceSr"a.ce.osoahcSdsrsrepaamec,reaierd"d.pahrssró.eesmrafbpaaeeldsmeTóf.c,lalrirmisoeepriedlrer,ipnTovodaeo,gcsraleiegemailaunioais"rapoqyepgarnegiaperdysnanuo"saJvduaicsmetceiiJrdqnlniparupuecmdnuemuaidilcoalreidntddaeCeecuaerooaadtduaeospmcrieeuaestcqínelalenaiaeasndemsopndivott,sneeoqcíortbsulsdloiolbsatnetatiadelieocoinsavrta"ocoeuceiinemeoeo,mJdceecraotJnrc,edlocniltcirrocesellelscaleuavarlnodeieeentcivaaasdiodocnet_eaisanoeeaoealere,snnsuaeotneiinseiconressrlslpndoc,iesnntprritcandsnconcrynrdlddnuinstasiryypcianuoorcstcuaycupisiconciucatoeoastuoicoccdotlunduruueinoouriroinliuirasuoriauatetrlnyruniaotateenoleunealeseaojcbiutiopeuldryybeet,tacsdinpuoaooisitetasn,rrcatirsarttylntceoencdordoiorco:liomeictlooyaoettrliribsaoeylieocicioodriasaeebiln.oomdlAco:ldovaaaoytcununsitsllaeryAvnldrurslanaaetuoppoeunarcu.ueaacn)aáiyaaEaañraaeeceualeálariyoreacñuiotirEaqe)eeltpqoaiurrlcolrinsoinnnpnsiilinlt.iieetcartolstnesitsndloplnnurannoisíaun.svoaocíniseicloodcnc.efceancmoocva2eciefeenc,vsacomeosvs.2aceoibnneoaualesomo.dsabsnfuoísmec,iae5ícani"o.relnblt5edfiaolsnsiaaltnn"rlrsetbirentyliaalosbie9ioliccstnrsaeeioccs9toeosrley,tlcsidisri(ddtiduicceitioastoolirdidnsitslt(sl,sioAlotiienitsodoreeqctileaueosqioeddssieinnAaunetttotelsuod,nddetceiunuuuerltscosuetcseaoadclltcusleeue,lceyaloratiarecaepcrAitirlsetlei.on,pdeecrtn.cncxatoreeoefdcesAiyudsmtnailoe2eeeeonxaefreriloomss.rsbsctxnnnelthabsceoltnosceAnntrceodssrlxien0oontdhrpateilal2aisoAcatctettnseltctiiideleap1rillaecooaetiepalolim0lsAtilerat0tsonoicianuucóaclatAiplcuauelriosadmtdsrcelccyucdt0óilutterlsndyouo'clcdolcstciedaecstieieis.carotaceeapdneioedaloesiió2i'innteindnias.d,dxóióosoie2poxdarósn.lenetnóossóod,n5dcxal2coeir1txttonnLern5lisndd2nt.lddoarn1rnerniicldd9savel68ecddasttolaa9aadrit6eaaaLril8aseletaasiteievleá0euisdasssádsdplaaedeen0rnssdaulrfpndoimidnfd'psneitdaiddnipmnanppemis,uladeasdeoasecodclismaiireCcatroceautuooratalviacermrspeecfefesicnosasoaatvNeiuaueleosIsjsbsdeomprinetelblfuioufNhdaeg:a-usiaeotfalieciaitcplgse"oIdaelct-cllsaneee"caneaiCdeaear'tsadrl-ettpCsriedoaaed.iCoCa1lyirrioiqa-1doiereccdedqytdAeodiooidt-dneeeaA9aiSesrldcnSaoainu9ediveea-uesraceócreen6sluvsasi-ertaalrdaassiasr6eoieussóoanyedn-t7selesnatealos)ettelytlalsauuanylyn7oannaanuayeauyeaaarss)rl
+
+o
+
+iinnssttaanncciiaa,, eenn ccuuyyoo ccaassoo sce elleevvaarráánn llooss antteecceeddeenntteess a llaa Corttee"".
+
+aalipdpadauarucureecttenetr..,rt55ordeodeoo55esccesr00rnmhnha*a22ooduididand.n.ee22pmpíomiolc)lc)ooCiLiiCriLrarannreeaórórasilislsdCedeosloCatyiyitlrSgglru-eauSaeooaJsctcJst,ieiPcv,pióóevnidornnnóoreosneccjrsueeqirdtedisqeeucttaaieuorocelilrasnesiaCaC,d,cidlinoiroionveqnfqssirgfuslfirlnáfteeaiqiiatnltjmuulrlauroljeceeconeaspipiosndndosuunteiisnetosteaaeanapshnlnnli,ohadidsnodaaedaerueudexeddd:xpieeai"na"qnnpenpTTcupaceadloioilnodoenieincddznnidzndsaaaeosaetoscstsissitpitiisóumseóeiecncemrnu.i,ismvvon,eopepniippncncnrarrieriapi-lepdind,-anaeillceicelcrerclennieeoeosslislcceinsinpoe,oott,flafalsisnnoorromm-seeeaarresmmssenddeonoonnoataeetlilttiudueedennelIccooonoonaoaiidoofrferdessenemenmsuseucceqtetattasalqsaaaulebsebdduseuuglglooeeedsídíostsccotoseieiteetmmopprlrooooolleeloooasasrrll
+
+CCoonnssttiittuucciióónn,, tteennddrráá iinnccoonnssttiittuucciioonnaalliiddaadd
+
+ffacullttaaddeess dde promover aannttaala CCorte SSuupprrema ddee JJuussttiicciiaa llaa aacccciióónn ddee eenn eell modo eesstiaabbllecidoo por disposicciioonneess de eesstte CCaappítíutulolo"".'------ --- ,
+
+YY eellAArrtt..555522ddeel lmmeennccioionnaaddoo c.uue..rpo lleeggaalleessttaabbllece: ""AA1l pprreesseennttaarr ssuueessccrriittoo ddee
+
+dridrineneeecgómgmololaaaannmmnnssddtteeiiaattnnuuattaccooiiloloaaonnCaCaaaollco.c.rtrttCotoeeiintStnaSaouorruraprapmmrraeeaadmmtteiiavmoddáeedsd,JeeJuluaasasutnuinttciotcoooiirarrarmi,i,deaeal,dlada,dceceitirmotreoerpcrcmhuuhmogogee,nnnnaecaecxdidxiooeoeonnn,n,aacocoriraióaóeencnncnllgaagsrasrauaarurmamacnncaeetatnsíníaasotteoe,oo,lllaaaplaprldleireniidynsyci,ps,cidppoidpeoiseocisioccrircqeieqiótuótouonene,,
+ssoosstteennggaa hhaabbeerrssee iinnffrringido, ffuunndaanndo eennttéérrmmiinoss ccllaarrooss yyccoonnccrleettoosslIaappeetitciciióónn.'---
+
+a
+
+ncncoaoantntututrrrraaaappllAoeeAoszzlsliraaircece,,iisósód«ppnneleee,,bccbsseteteeooah,'haccacacoroaerraredrdrdemedimstsiaitpptuirtiooididnlnoalodduleelaatssticiteectouñ.oñrnlanaalsulsrlaua.uirlidrtldtqaqaaauudcecdeooqnqdndsuusetiieiteetiutunnuuncpcpiniroreeniitntnaeaetltlnneeedderlreeelééevpspsvararpododpamamaarpoorptotvivoicrceerujurrjuu-luluaeeancnrcraeaeyssyaayccdyccTidiriTóórierrinniebcbdudtcuoenetno,eaaels'lseeettesasna,n,
+
+qquuiiecnneessnnoosseeeennccuueenntrtraannleleggititiimmaaddoossppaarraahhaacceerlrolo. '------
+22.3.3))DDeelalalelecctuturraaddeJltaus,nnoorm.*aussccoonnstsittiutucciioonnaalleess trtraannssccrriippttaass nnoossuurrggee qquueelalaSSaalala
+
+cccECCcccEooosoooonsonntnnnanotnstsaosntrcustrncuadietaletdilrrtotutrriauoaiycoosctsyiatssioraorxerrneaxnaeeasmaaaosmtllita1lolviivdivatldvaCieeadeemCrmalarallareasaeltrnaCanlpiCpatnotieoMn.oocrMrcretor.teaos.lenaláogtnoSsgaSsnsbtsubnituatlJpila"utipe,uur.r,crceipecredipmicioo.mdouo.enraan.arssastaldlaldylipaeipysdeosoTJaavJruTdrdrvuísliralísdabtiaabsidteucisCecuCpinaianoaparcaoaonrcttlnoteoltesceeosncstsenssiteg,istng,tsuanpauaoapcoluccrleiucmreioeómsoesmsnamsdatsdoilteolusviaeavdusolsdocealsefsaobcfabaayomecyeccarmdurupcdyelpliyecteóeaaritóaeenrtdteernsnteirsnoybcisobycliuudlduiaudaccceedceieiióieoóeeolsneannsstnlsátteaeeeáatseasnlxniSeltjmciSeujtmxuaeendaclidnpdiaiteltdiacaceacpyeidriidacyaróallnialóeanlenaoasns.ssoa'
+eennccoonnttrráánnddoossee ccoommpprreennddiida eennttrree eelliaassl|aaddeeeevvaaccuuaar rccoonnssuultlatass, ,ééstsataesesinineexxisistetenntete.'UUnnaa leleyy,,aaúúnnddeelalaimimppoorrtalanncciiaaddeel lCCóóddigigooPProrocceessaal lCCivivili,l,nnooppuueeddeefifjiajarrddeebbeereressyyatartirbibuuccioionneess
+qaseMiqnMe,buaqiiunqerbueeiiéerlmerill,eoimlittld"rbesot.adebexru,cxeotra2ooo"tsuaoo0n2scutdrv1od0o,cte.oer5e1norilrnelnsz5iTsTznctasieari"rsrtoiiniuoriboetobnuctnnnuancuaiatnodlialnoalelnaeadaansatrsaladeelrc,eldmen"c,opmneAonipoAsnpisAossiAtsctseóipiuótttt.nliueauarttnuarulyacaaPyaiequcóeuPnquuinnnnuótuenaettenna"lostleatleeoalen8eym"nnnym8elpilsosniopasusmearumCcanmraaomailCocvanloCoaimStflmneSiJfeyyjtsieJeanrjtanCecastrCcatoietcooaófiaoióimdcnófrmdniiemnóredemcenredaciarcadeiclodeaiiiantiaeeoelrolrntlar,sroofoaseiSsnfScnssiefeciiaensóxofincaixoontóuocatNnauiolNntS°ilroantScdaa"rd1cldaidluen7la1ielusniaa/7sri2adrrn./id.r02eoanEiea01Eolsdp1a5sedlrpm5ael.erdm.evá1.lde"/váis4'l/esi/4,sl/st/.od,ant/.laeo.sd"snise'si
+
+CCOonRrTrE, SSUupPRnErpMuA. ,DrJEuJUsSrTICICtIlA,
+r,8 09 10
+/¿
+
+CCOONNSUSLUTALTA CCOONNSSTITTIUTCUIOCNIOALNAL EENN::
+RREECoONNSSTIITTUUcCTIóÓxNDDEELLEExXPPTTEE..RR..HH.P.P.. DDEELL AABBGC.. ANASTACIoOaARRcG¡A,ÑÑaAEENN EELL JJUUIICCIIoO:: ""BBAANNCCOONNAACCIOIONNAALLDDEEFFOOMMEENNTTOOCC// SSTTAA..
+IISSAABBEE AAGGRROOIINNDDUUSSTTRRIIAALLGGAANNAADDEERRAASS..AA..SS//
+nE.JrErcCuUcCróIÓNN HIIpPoOrTEECCAARRlIAA"". . aAÑÑOo:: 20166 —- NNo°
+11931. -------*-
+
+.'lqlXl
+
+1É
+
+¡td rr el cual consullttaann rreessppeecctotoaa llaa vviiggeenncciaia ddeellAArrtt 99"° ddee llaa AAccoorrddaaddaa NN"°
+
+iieemmbbrreeddee 198855,,eenn eel cuall sse diissppuussoo qquuee el turrnnoo de looss AAmmppaarrooss eenn
+
+c
+
+testatanncicaicaicóinónyyccoommppeetetenncciaiaeennlolossrreeccuursrosossddeeaappeellaaccióiónnsseerreeggiirrááppoorr eell
+
+t ábrriiccaaddeelolos sTrTirbibuunnaalleess,, oo,,ssi i,f,ufueemmodoidfiifcicaaddoo ppoorrlalaAAcocordrdaaddaa559933//099,,
+
+teñidooppoorreellloo eessttaass cqauussaass ser ssoorrteaddaass.. ""SSEE RRESUELVWE HHAACCEERR SSABEERR $QUUEE
+LL,44 CCOORRTTEE SSUUPPRREEMMAADDEE JUSTIICCIIAA NNO EESSÓÓRNGEA¡NO DDEECCOONNSSUULLTTAA.".'' EENn
+ccoonnsseeccuueenncciaia,,Ilaa ddee eevvaaccuuaarr ccoonnssuultlatassrreeffeerrididaaaa llaa Sallaa CCoonnssttiittuuccioionnaal lddee llaa CCoorrttee lliissaa yy llllaannaammeenntete nnoo ffoorrmmaa ppaarrttee ddee nnuuee§strroo oorrddeennaammiieennttoojjuurrííddiiccoo..----
+
+3)) LLooss Juueecceess ssee encuenttrraann oblliiggaaddooss a ffuunnddaa¡r sus resolluucciioonneess en la Constittuucciióónn
+
+Nacciioonnail yy en llaas leyyees (Art. 256, CN)).. Y han de hhaacceerrllo, consciieenntteess de quuee suss faalllooss
+
+eessttaarr¿álnn sujjeettooss al rreecuurrssoo de revisión. Sonn llaas paarfteess liittiiggaanntteess las que, eventuallmmeennttee,, hhaann
+
+o
+
+de objjeettaarr la constittuucciioonnaalildidaaddddee llaass nnoorrmmaass aappllicicaaddaasseenn llaa deciissiióónn dell casoo qquuee lleess ocuuppaa,, parraa lo cual tiieenen los resortes legalleess perfitnineenntetess.. MMááss allláá del hechoo decisivvoo ddee
+
+que l!a SSaalla Constituciioonnaall carece de aattribuciioonneess para evacuarr consullttaass,, desddee un ppuunnttoo
+
+ddee viissttaa práctiiccoo,, hacerlo prreesupoonnddrráá un prejjuuzzggaamiieennttoo y un diisspendio innnneecceessariioo ddee llaa
+
+aaccttiivviiddaadd jjuriissdiicccciioonnaall..---
+
+4) En ateenncciión a las cconsideracionnees que anteceden, considdeerroo qquuee no ccorrreesspoonnddee
+evaccuuaarr llaa consullttaa rreeaalilzizaaddaaPpoor reell TTrribibuunnaal l d AAppeellaacciión eenn llooCCivivililyyCCoommeerrcciial,
+
+PriimmeerraaSSaalala, ,eennlolsostétrémrminionsoesxepxupeue • EEss mi vot ui
+
+Con lo que se dio por
+
+el act , fi ando SSSS..EEE., todo por ante mií, de qquuee
+
+certtiiffi iccoo,,qquueeddaannddooacaocrodraddada se lra que e • atamente siguuee::
+
+me
+MMIINIS • AA .sS..JJ.
+
+o
+
+AAnte mí:
+
+AAbog,
+
+t rriioo
+
+/l,i
+
+1.4‘4 ."d«##"{k"'n GL
+
+DYS E. BAREIRG Ministra
+
+RICA
+
+OoN OOFRBETES§
+MMiinn trroo
+
+SSEENTTEENNCCI
+AAsuncciión, 4t
+
+NUM a, . oO:: ddee .d91¡1 <o-
+
+-‹1.?.-3`4k i 9¿-ü'1 ,rlrr1(
+
+ddee22..0011
+
+*-
+
+VVISTOSS:: LLos mméérriitoss ddeell AAcueerrdoo qquue aanntteceden, l[aa
+
+CCOORRTTEE SSUUPPRREEMMA DDE JJUUSSTTIICCIIA
+
+SSaallaa CCoonnssttiittucional
+RREESSUUEELLVVE::
+
+Tü
+
+'i
+
+&
+
+vr
+
+*
+
+SE Il l -, !,
+
+DDEECCLLARAR llaa iinnconstiittuuccioionnalaidliaddad ell artíccuulloo2299 de la LLey NN°o22442211/0/
+
+e!-{jfJ,¿r G:
+
+RReeoorrddeennaammiento AAdministrativo y de AAddeeccuuaacdi' nnF aal"l" yyssuuiinnaapplliiccaabbiillidad eenneellpprree
+
++-
+
+cca¿stsoo.
+
+AANNOOTTAR yyrreeggiissttrraarr..----
+
+i
+
+(}1
+
+G,&4*1#.:yxle4nlE2tsirrrO{sÓylvI,DcICeA
+
+tryam Pgeññ"an
+AAnntteemmíí: MMININISISTTRRAACC.
+
+S
+Nlinistl o
+
+Abog
+
+ónM tíne
+r¡o

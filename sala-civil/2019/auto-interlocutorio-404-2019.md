@@ -1,0 +1,159 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2019-05-07
+number: "404/2019"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=70565"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Civil"
+tipo: "Auto Interlocutorio"
+codigo: 70565
+materia: "Civil y Comercial"
+---
+
+# Auto Interlocutorio N.º 404/2019 (Sala Civil)
+
+Conm
+
+S u pREMA o,IUSTICIJA ICIO:
+
+'ITUPUCNRCTÓN PLANTEADA POR LA DRA CONCEPCTÓN
+
+sÁNcHrz, MTEMBRo DtrL TRTBUNAL DE RpnlecróN DEL TRABAJo
+
+SEGUNDA SALA A LA TNHTeTcTÓN DEL AMGISTRADo RAFAEL
+
+CABRERA RreuELME, MTEMBRo DEL TRTBUNAL DE epelacróN DEL
+
+TRABAJO PRIMERA SALA EN LOS AUTOS: COMPULSAS EN MARCOS
+
+AURELIO ESTIGARRTBIA C/ ITAIPU BINACIONAL S/ REINTEGRO
+
+AL TRABAJo Y CoBRo DE GUARANÍEs,,.
+
+A.T. Ns 4o q
+
+Asunción, O> de [4yo
+
+del 2.479.-
+
+Y V]STO q -a,5 LU5 d.L-l LU>
+
+C O N S I D E R A N D O:
+!
+
+1
+?.)
+
+i
+
+6'? a rmp'ugnacron de la
+
+Concepción
+
+Sánchez,
+
+-.aQ)f.az¡Jo-
+Miembro
+
+O
+
+deI Tr ibunal de Aoelación en l-o Laboral, Segunda Sala de la
+
+Capita I a Ia inhibición de} ftf8fiS?o del rribunal de Apelación
+
+en Io LaboraI, Primera SaIa de Ia Capital Abog. RafaeI
+
+Cabrera Riquelme/ cuyo informe se encuentra elevado a fs.6/1
+
+de áurcs
+
+A fs.9 de autos obra la provídencia de fecha 23 de
+
+junio de 2.A76 por eI cual se llamó autos para resolver
+
+Como cuestión previa, es necesario mencionar que por
+
+Resolución N:6780 del 29 de Mayo deI 2.077 dictada por la
+
+Excelentisima Corte Suprema de Justicia, se declaró vacante
+
+o
+
+el cargo de l-a Miembro deI Tribunal de Apelación en Io LaboraI, Segunda Sala de la Circunscripción Judicial de la
+
+Capital en virtud a fa renuncia presentada por Ia misma.-
+
+Asi mismo, por Resolución Número 1099 deI 24 de abril
+
+deI 2.078 dictada por Ia Excelentísima Corte Suprema de
+
+Justicia, s€ declaró vacante el cargo del Miembro del
+
+Tribunal de Apelación en lo Laboral, Primera Sala de Ia
+
+Circunscripción Judicial de la Capital en virtud a Ia
+
+renuncia presentada por el mismo
+
+En ese sentido, conforme a las consideraciones
+
+expuestas precedentemente corresponde en Derecho declarar
+
+carente de objeto Ia impugnación formulada y remitir 1os
+
+autos aI Tribunal de origen a los efectos pertinentes
+
+Por tanto, eo mérito de las motivaciones que anteceden,
+
+la Excelentisima,'
+
+CORTE SUPREMA DE JUSTICIA
+SALA CIVIL Y COMERCIAL R E S U E L V E:
+
+DECLARAR carente de objeto fa impugnación de 1a Dra. Concepción Sánchez, /-MaaieasmazbpÁro- deI Tribunal de Apelaclón en lo
+
+LaboraI, Segunda SaIa de la Capj-taI a 1a inhibición del /Menielomnr/b.sro del Tribunal de Apelación en Io Laboral, Primera SaIa
+
+de la Capita l.
+
+Rafael Cabrera RiqueIme, conforme a Io
+
+expuesbo e éf exord
+
+TIR estos utos aI Tribunal de origen
+
+OTAR, regi-s rar y notificar
+C
+
+MI
+tv{ini*ro
+
+k, (,
+
+(á,s"{A
+
+Dra'
+
+Ministra
+
+o
+%,u, Jú'&'n'"'§"ry
+
+üke\;",e¡s' ¿n{o",c*,.. O h g¡cn V¡l€"
+
+- "
+v
+
+-
+
+-:\/.,
+
+,¡
+
+'t¿
+
+§
+
+(-l
+
+o

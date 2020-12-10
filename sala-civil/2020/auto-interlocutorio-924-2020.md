@@ -1,0 +1,123 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2020-12-10
+number: "924/2020"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=84209"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Civil"
+tipo: "Auto Interlocutorio"
+codigo: 84209
+materia: "Civil y Comercial"
+resultado: "No Hace Lugar"
+caratula: "JUICIO: \"RECURSO DE QUEJA POR APELACIÓN DENEGADA INTERP. POR EL ABG. JUAN BAUTISTA OLMEDO EN: NEGOCIOS Y SERVICIOS S.A C/ JUAN BAUTISTA OLMEDO BENDLIN S/ ACCIÓN PREP. DE JUICIO EJECUTIVO”."
+---
+
+# Auto Interlocutorio N.º 924/2020 (Sala Civil)
+
+JUICIO: "RECURSO DE QUEJA POR APELACIÓN DENEGADA INTERP. POR EL ABG. JUAN BAUTISTA OLMEDO EN: NEGOCIOS Y SERVICIOS S.A C/ JUAN BAUTISTA OLMEDO BENDLIN S/ ACCIÓN PREP. DE JUICIO EJECUTIVO”.
+
+rvf*filru§s8TrfIfci"IA"
+
+.IUICIO: "RECURSO DE QUEJA POR APELACION DENEGADA INTERP. POR EL ABG. JUAN BAUTISTA oLMEDo EN: NEGOCIOS Y SERVICIOS S.A. c/ JUAN BAUTTsTA oLMEDo BENDLTN s/ accróN pREp. DE
+JUICIO EJECUTIVO". *
+
+r. e. u"..-9.?tr
+
+Asunción, l3 de Cl¡u?r-b,e del 2.020 Y VISTOS: Ef Recurso de queja por apelación denegada 1n erpuesto por e1 Abogado Juan Bautlsta Olmedo contra e1 A.I. No
+
+452 del- 19 de Octubre de1 2.020, dictado por eI Tribunal de
+
+Apelación en lo Civil y Comercial, Quinta Sa1a, que denegó los Recursos de Apelación y Nu1ídad interpuestos por e1 citado
+
+Profesional contra el A.1. No 411, deI 4 de Septiembre de1 2.020,
+
+Ias demás constancias; y
+
+CONSIDERA
+
+N D O:
+
+Por Auto Interlocutorio No Att, del 4 de Septiembre del-
+
+2-020, el Tribunal de Apelación en l-o Civil- y Comercial, Qulnta
+
+SaIa, resolvió: "1- - NO HACER LUGAR a.l- Recurso de Queja por
+Apelación Denegada, interpuesto por el Abg. Juan Bautista Olmedo
+
+Bendlin, actuando en causa propr_4, de conformidad con 1os
+
+fundamentos expuestos en e1 exordio de l-a presente resofución.
+
+2.- ANOTAR...".
+
+EI Articulo 403 del Código Procesal Clvil establece: "E-Z Recurso de Apelación ante la Corte Suprema de Justicia se
+
+concederá contra fa Sentencia Definitiva del Tribunal de
+
+ApeTación que revoque o modifique fa de Primera Instancia. En
+
+este úftino caso, será materia de rlcurso soLo 7o gue hubiere
+
+sido objeto de modificación y dentro déL linite de J-o modificado.
+
+Contra Las sentencias recaidas en Los procesos ejecutivos,
+
+posesorios y, en general, en aqueTTos que admiten un juicio
+
+posterior, no se da este recurso. Procederá también contra Las
+
+resoTuciones originarias deL TribunaJ de ApeTación que causen
+
+gravamen irreparabfe o decidan incidente" .
+
+De 1as constancias arrimadas a esta máxima Instancia, se
+
+advierte que eI A.I. Ne 411, del 4 de Septiembre del- 2.020, no es
+
+originario de1 Tribunal- de Apelación, yá que fue dictado en
+
+revlsj-ón de una Resolución emanada de1 respectivo ,Juzgado de
+
+Primera fnstancia
+
+...//... Es decir, el Juzgado de Primera Instanci-a denegó los
+Recursos interpuestos y e1 Tribunal confirmó 1a denegación a1 rechazar el- Recurso de queja por apelación denegada interpuesto ante dicha Instancia. Por Io que se advierte que, efectivamente, en autos se ha cumplido eI Principio de Ia doble Instancia, una de las garantias del debido proceso, respecto de Ia concesión de 1os Recursos. De 1o expuesto se tiene que no concurren los presupuestos de recurribj-Iidad, a norma del Articulo 403 de1 Código Procesal CiviL.
+POR TANTO, fundada en 1as motivaciones precedentes, 1a
+Excelentisima;
+
+CORTE SUPREMA DE JUSTICIA
+
+SAIA CIVIL y COMERCIAL
+
+RESUELVE:
+
+NO HACER LUGAR al Recurso de queja por apelación denegada
+
+interpue sto por e1 Abogado Juan Bautista Olmedo contra ef A.I. NO
+
+452 deI 79 de Octubre deI 2.020, dictado por eI Tri unal de
+
+Apelac j-ó en o Civil y Comercial, Quinta Sa at or l-os
+
+fundame tos expl .lc tados.
+
+RE ITIR este icio a1 Tribunaf de or j-g
+hub aere lugar en Derec
+
+para t qu
+t_
+
+A R, reglstrar notificar. (
+
+e oMa rtinez on
+n¡stto
+
+lbút ¿2, {,
+,filúst1v
+
+Ante mí:
+
+Pie¡in¡ O.rr+ne
+.+ctlBl]lá secreteriatludiqiql rU.-§§l
+
+'{1,*

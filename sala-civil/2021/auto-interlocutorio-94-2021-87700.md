@@ -1,0 +1,145 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2021-02-22
+number: "94/2021"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=87700"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Civil"
+tipo: "Auto Interlocutorio"
+codigo: 87700
+materia: "Civil y Comercial"
+resultado: "Rechazar"
+caratula: "2021. MOHAMAD MAHD I S/ CARTA DE NATURALIZACIÓN . N° 882, FOLIO 79 VLTO. AÑO 2019."
+---
+
+# Auto Interlocutorio N.º 94/2021 (Sala Civil)
+
+2021. MOHAMAD MAHD I S/ CARTA DE NATURALIZACIÓN . N° 882, FOLIO 79 VLTO. AÑO 2019.
+
+CORTI
+
+EXPEDIENTE: .\MOHAMAD MAHD I S/ CARTA
+
+So'uIupsRrrl¡cmt-r
+
+r
+
+DE Narun¡¡,¡zacrór¡' , N' a82, FOLIO
+?9v1ro, AÑO 2019.
+
+7q tsé
+
+r. m....9{
+
+A UNC I
+
+2¿ de ¡cbe,ro
+
+der 2.0L,.i. -
+
+Y VISTOS: El .
+
+iente formado por solicitud de Carta de
+
+Naturalización para hamad Mahdi, Ias demás constancias, y;
+
+ONSIDERANDO
+
+A fojas 57158 de Autos, Ia Abogada Karina Rocca Martinez, se presentó ante fa Excel-entisima Corte Suprema de Justiciá, en nombre y representación de Mohamad Mahdi y solicitó obtener fa Nacionalidad Paraguaya por Naturalización, acompañando 1os
+recaudos exigidos en 1os Articu.Ios 37 y 40 dé la Acordada N" 464 de1 26 de Junio del- 2.00'7 y Ios Articulos f48 y 154 de ta Constitución Nacional.
+Antes de pasar a analizar la presente solicitud de naturalización corresponde remitirse al marco normativo aplicable al presente caso y a este respecto nuestra Carta Magna en su Art. 148 enuncia: "De la naclonalidad par naturafizacian: ¿os extranjeros podrán abteler la nacionalidad paraguaya por
+naturafizdción si. reúnen 70s sigúientes requisltos: 1. mayoría de edad; 2. radicacj-ón ninima de tres añas de edad en territoric,t naclonal; 3. ejercicio en e7 pais de aTguna profesión, oficio, ciencia, arte a industria, y; 4. buena canducta definida por Ley,,
+E.I recurrente ha probado que es mayor de edad, habiendo nacido en Kakaiet AI Jeser, República del Líbano, de estado civil casado, de profesi-ón comerciante, con Carnet de Admisiórr Permanente Número 00205830 (fs. 3? ) y Cédu]a de Identidad Paraguaya Número 1.769.611 (fs. 42).
+Ahora bien, en 10 que respecta al presupuesto enunciado en e] numeral 2 de Ia norma constitucional, consta que e1 mismo obtuvo La radicac.ión permanent.e en fecha 3 de Noviembre de 201/ según informe de Migraciones agregado a fs, 6g169. Sobre e.I punto el Art. 42 de La Acordada N." 464 de1 26 de Junio del 2.007 es claro al menc.ionar: .....¿a radicación ninina de f¡es años en e-L territorio nacionaf, contempfada en ef Art. 14g de la Constitución Nacional, es u,na radicación continuada que empieza a cortárse a partir de l-a obtención de fa radicación permanente poÍ parte del interesddo. por tanto, no procederá acordar jd natural"ízación cuando: a) Ej interesado no haya obtenido su
+
+radicación pernanente, o a partir de elfa no haya cumplido 7os
+tres años de radj"cación requeridos...". Ante esta circunstancia. aI constatarse que e1 recuirente no
+cumpfe con eI reqrrlsito de la radicac.ión mínima exigida en e1 Art. 148 de La Constitución Nacional y e.I Art. 42 de la Acordada de referencia, corresponde rechazar Ia solicitud de naturalización presentada por Mohamad Mahdi.------
+PoR TANTo, Ia Excelertisima;
+
+CORTE SUPREMA DE JUSTICIA
+R E S U E L'V E:
+
+RECEAZAR el pedido de Ia carta de naturalización solic.itada
+
+por Mohamad Mahdi, nacido en Kakaiet A.I Jeser, RepúbI
+
+del
+
+Libano, en fecha 20 de octubre de 1792, hijo de Sharifi y Ro za
+
+Aki1, con Carnet de A
+
+rmanente Número 00205830, Cédul-a
+
+e rd ntidad P
+
+ya
+
+ro , 1 .1 69 . 6'1'7 Pasaporte N'RI2169761,
+
+eco for{i
+
+Io exp
+
+el exordio esta Resolución. ---
+
+! .\t....
+
+--\----
+
+tir,ú¡t¿zK
+
+s\cfc
+
+or Anle L
+
+A
+
+rto
+
+Í\ tinez Ministr o
+
+Simon
+
+Dt.
+
+(
+
+Pto
+
+1n
+
+ne¡ 0
+
+Dra. á¿A,«
+
+I 9ry (&or, -Y/,": ''"'
+
+o
+
+I\NGIINNS
+
+Dr.cÉsAs Mi{$ko
+
+M¡nistra
+§I
+
+1+l ood .r $ - c'51
+c.,.
+
+Sbta¿csc,ikc. ror.r. Úole
+P.'. Secrcr¿'
+
+a rÍ,üood
+i..r rr - c'§¡
+
+o.
+
+r
+
+I
+
+iá* ^ SECREIARI
+
+t

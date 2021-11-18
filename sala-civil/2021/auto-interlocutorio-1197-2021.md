@@ -1,0 +1,71 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2021-11-18
+number: "1197/2021"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=88343"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Civil"
+tipo: "Auto Interlocutorio"
+codigo: 88343
+materia: "Civil y Comercial"
+resultado: "Declarar Inoficioso"
+caratula: "2021. \"RECURSO DE QUEJA POR RETARDO DE JUSTICIA INTERPUESTO POR EL ABOG. CHRISTIAN TUMA EN: ALEJANDRO DE LA CRUZ DÍAZ C/ MARÍA ACELA GODOY DE GUERREIRO S/ NULIDAD DE ACTO JURÍDICO\".-"
+---
+
+# Auto Interlocutorio N.º 1197/2021 (Sala Civil)
+
+2021. "RECURSO DE QUEJA POR RETARDO DE JUSTICIA INTERPUESTO POR EL ABOG. CHRISTIAN TUMA EN: ALEJANDRO DE LA CRUZ DÍAZ C/ MARÍA ACELA GODOY DE GUERREIRO S/ NULIDAD DE ACTO JURÍDICO".-
+
+!
+l/
+EXPTE: "RECURSO DE QUEJA POR RETARDO DE JUSTICIA INTERPUESTO POR EL ABOG. CHRISTIAN TUMA EN: ALEJANDRO DE LA CRUZ DIAZ C/ MARIA ACELA GODOY DE GUERREIRO S/ NULIDAD DE ACTO JURÍDICO".--------------------------
+
+A. I. N-, P9+ .
+
+Asunción, l'6 de
+
+del 2.021.-
+
+.(,
+
+. /,.,
+
+'\)
+
+$'¡ ,Y I )~t_~. . El Recurso de queja por retardo de Justicia
+
+interpuesto por el Abogado Christian Turna, obrante a fs .16,
+
+las demás constancias, y; -----------------------------------
+
+CONSIDERANDO:
+
+Que, el Abogado Christian Turna, interpuso Recurso de queja por retardo de Justicia, en los términos del escrito obrante a fs.16 de autos. Manifestó que han transcurrido en exceso los plazos procesales como para dictarse Resolución en dicho Juicio, habiendo el mismo urgido sin que hasta la fecha se haya dictado Resolución alguna.---------------------------
+Ante la interposición del mencionado Recurso se dictó la Providencia con fecha 11 de Mayo del 2. 021, por la cual se ordenó oficiar al Tribunal de Apelación en lo Civil y Comercial de la Capital, Primera Sala, a fin de que informe la situación procesal en que se encuentra el Expediente caratulado: "ALEJANDRO DE LA CRUZ DIAZ C/ MARIA ACELA GODOY DE GUERREIRO S/ NULIDAD DE ACTO JURÍDICO".-------------------
+El Tribunal elevó el informe correspondiente y manifestó que ha dictado el Acuerdo y Sentencia Ni42, con .fecha 24 de Mayo del 2. 021, en el que resolvió lo incoado por el aquí quejoso.-----------------------------------------------------
+En las condiciones apuntadas, corresponde declarar inoficioso el estudio del Recurso de queja por retardo de Justicia planteado, ya que ha desaparecido el motivo que dio lugar a la formación del Expediente, por lo que carece de objeto la tramitación del mismo.-----------------------------
+
+POR TANTO, la Excelentísima;
+
+CORTE SUPREMA DE JUSTICIA /
+SALA CIVIL y COMERCIAL /
+
+R E s u E LV E:
+
+RLrso DECLARAR INOFICIOSO el estudio del
+
+de quej por
+
+\
+
+retardo de Justicia interpuesto por el ·~bogado
+
+Turna,
+
+e Apelación en lo
+
+rimera S
+rtgistrar.
+
+Píerína Ozu:na Woorí
+.'Actuaria. Secretarw.JuáícíafII - C.S.

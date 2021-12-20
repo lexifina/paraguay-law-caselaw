@@ -1,0 +1,137 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2021-12-20
+number: "1304/2021"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=88460"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Civil"
+tipo: "Auto Interlocutorio"
+codigo: 88460
+materia: "Civil y Comercial"
+resultado: "Ver Observaciones"
+caratula: "2021. INFORME DE RECUSACIÓN SIN CAUSA FORMULADA POR LA SRA. CELSA CONCEPCIÓN CHENA GALARZA EN EL EXPTE.: AURELIO ADRIÁN CHENA GAUTO S/ SUCESIÓN INTESTADA CONTRA EL MAGISTRADO DEL TRIB. DE: APELACIÓN C. Y C. 1A. SALA, DR. MARCOS RIERA HUNTER'."
+---
+
+# Auto Interlocutorio N.º 1304/2021 (Sala Civil)
+
+2021. INFORME DE RECUSACIÓN SIN CAUSA FORMULADA POR LA SRA. CELSA CONCEPCIÓN CHENA GALARZA EN EL EXPTE.: AURELIO ADRIÁN CHENA GAUTO S/ SUCESIÓN INTESTADA CONTRA EL MAGISTRADO DEL TRIB. DE: APELACIÓN C. Y C. 1A. SALA, DR. MARCOS RIERA HUNTER'.
+
+I
+
+"INFORME DE RECUSACIÓN SIN CAUSA
+
+POR LA SRA. CELSA CONCEPCIÓN CHENA
+
+EN EL EXPTE.: AURELIO ADRIAN CHENA
+
+GAUTO S/ SUCESIÓN INTESTADA CONTRA EL
+
+MAGISTRADO DEL TRIB. DE: APELACIÓN C. Y C. lA.
+
+SALA,
+
+DR.
+
+MARCOS
+
+RIERA
+
+HUNTER'1 • ----------------
+
+A. I. Nº .. J)Ql..¡
+
+Asunción, ;)..O de clc0&n-..G.e.
+
+del 2.021.-
+
+recusación "sin expresión de causa" deducida por
+
+Galarza, por Derecho propio y bajo patrocinio de
+
+la sazón- Magistrado Dr. Marcos Riera Hunter, y
+
+CONSIDERANDO:
+
+En el escrito obrante a fs. 2/5, er; fecha 7 de Junio del
+
+2. 021, la citada recurrente presentó recusación "sin expresión de
+
+causa" contra -a la sazón- Magistrado Dr. Marcos Riera Hunter.----
+
+Ahora bien, antes de ade0trarnos al estudio de la procedencia
+
+o no del presente incidente ele recusación, cabe mencionar que en
+
+fecha anterior a la presentación del mismo: la Excelentisima Corte
+
+Suprema de Justicia, por Resolución Nº 8. 7'7C con fecha 26 de Mayo
+
+del 2. 021, resolvió aceptar la renuncia presentada por el -a la
+
+sazón- Magistrado Marcos Riera Hunter al cargo de Miembro del
+
+Tribunal de Apelación en lo Civil y Come re ial, Primera Sala de la
+
+Capital, a fin de acogerse a los beneficies de la jubilación, con
+
+vigencia a partir del 1 de Junio del 2.021. En tal sentido, resulta
+
+inoficioso el estudio de la presente recuEación "sin expresión de
+
+causa".------------------------------------------------------------
+
+En consecuencia, por las mot í.vac í one s señaladas, corresponde
+
+declarar carente de objeto la recusación ceducida por Celsa Chena
+
+Galarza, por Derecho propio y bajo patrocinio de Abogado, contra -a
+
+la sazón- Magistrado Dr. Marcos Riera Hunter.----------------------
+
+./ ....--::1¿~\r tanto, la Excelentisirna;
+
+. '¡ .
+
+("~, ~
+
+.... · .}:;t.,.·',t.•.'. ~}; ~
+
+•
+
+'1,
+
+"1
+.:..~ ~'
+
+*
+
+••. 1...' :<c_<~~q¡, .:! h
+
+'.
+
+. ,, . ,..._ (.Jfl
+
+CORTE SUPREMA DE JUSTICIA ~:ALA CI\'IL Y COMERCillL
+R E ~; U E L V E:
+
+\\',~ · --~ _gjlcLARAR carente de objeto la r e cu s ací.ón "sJn expresión de
+
+. ;,''
+
+\
+
+__ ...c......au.,.,~~_.,,i, ' deducida por Celsa Cher.a Galarza, por Derecho propio y bajo
+
+patrocinio de Aboga
+
+tra -a la sazón. Magistrado Dr. Marcos
+
+ter 7' po
+
+men:os expuestos.---------\
+
+L?; DEV
+
+esre Juicio al 'I'::::-ibun:ll de
+
+AR reg/istrar

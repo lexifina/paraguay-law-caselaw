@@ -1,0 +1,96 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2022-09-05
+number: "1273/2022"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=95592"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Constitucional"
+tipo: "Auto Interlocutorio"
+codigo: 95592
+materia: "Constitucional"
+caratula: "ACCIÓN DE INCONSTITUCIONALIDAD PROMOVIDA POR LUIS ALBERTO VELAZQUEZ C/ ART. 41 º DE LA LEY Nº 2856/06\" Nº 2888 - AÑO 2021."
+---
+
+# Auto Interlocutorio N.º 1273/2022 (Sala Constitucional)
+
+ACCIÓN DE INCONSTITUCIONALIDAD PROMOVIDA POR LUIS ALBERTO VELAZQUEZ C/ ART. 41 º DE LA LEY Nº 2856/06" Nº 2888 - AÑO 2021.
+
+CORTE SUPREMA EJUSTICIA.
+
+ACCIÓN
+
+DE
+
+INCONSTITUCIONALIDAD
+
+PROMOVIDA POR LUIS ALBERTO VELAZQUEZ C/
+
+ART. 41 º DE LA LEY Nº 2856/06" Nº 2888 - AÑO
+
+2021.---------------------------------------------------------------
+
+A.I. Nº: .....1}J:}.....
+Asunción, S de 5.e.-+-i.e.VV)~ de 20 71.-
+
+V~STA: la accion de inconstitucionalidad presentada por el señor Luis Alberto Velázquez, bajo patrocinio de abogado, en contra del Art. 41 de la Ley Nº 2856/06 que sustituye las Leyes Nº 73/91 y -1802/01 de la Caja de Jubilaciones y Pensiones de Empleados Bancarios del Paraguay, y;-----------------------------------
+
+CONSIDERANDO: Que, la parte actora alega que el acto normativo impugnado infringe. las
+disposiciones contenidas en los artículos 46, 47, 103, 109 de la Constitución Nacional.-----------------------------------------------------------------------------------------
+El artículo 550 del C.P.C. dispone: "Procedencia de la acción y juez competente. Toda persona lesionada en sus legítimos derechos por leyes, decretos, reglamentos, ordenanzas municipales, resoluciones u otros actos administrativos que infrinjan en su aplicación, los principios o normas de la Constitución, tendrá facultad de promover ante la Corte Suprema de Justicia, la acción de inconstitucionalidad en el modo establecido por las disposiciones de este capítulo".-
+El artículo 12 de la Ley Nº 609/95 establece: "No se dará trámite a la acción de incoristitucionalidad en cuestiones no justiciables, ni a la demanda que no precise la norma constitucional afectada, ni justifique la lesión concreta que le ocasiona la ley, acto normativo, sentencia definitiva o interlocutoria". -----------------
+La Acordada Nº 979 de fecha 04 de agosto de 2015 establece en su artículo 2 "Disponer que tanto el tramite como el rechazo in límine de las acciones de inconstitucionalidad serán suscriptos por los Ministros de la Sala Constitucional de la Corte Suprema de Justicia, emitiendo su opinión en cada caso en particular'. ----
+Analizado el escrito de presentación se constata que la parte accionante ha indicado concretamente el agravio, como también ha citado las normas que considera vulneradas, exponiendo con claridad y precisión su planteamiento,
+razones por las que corresponde dar trámite a la acción de inconstitucionalidad y correr vista a la Fiscalía General del Estado, de conformidad con el artículo 554 del C.P.C.----------------------------------------------------------------------------------------
+POR TANTO, la; CORTE SUPREMA DE JUSTICIA
+SALA CONSTITUCIONAL RESUELVE:
+
+TENER por presentado al recurrente en el carácter invocado y por
+
+constituido su domicilio en el lugar indicado.---------------------------------------------
+
+ORDENAR la agregación de las instrumentales presentadas.------------------
+
+DAR TRÁMITE a la acción presentada por el señor Luis Alberto Velázquez,
+
+bajo patrocinj d abogado, en contra del Art. 41 de la Ley Nº 2856/06 que
+
+sustituye la Leyes º 73/91 y 1802/01 de la Caja de Jubilado s y Pensiones
+
+de Emplead s Banc ios del Paraguay.-------------------------------- ---- ---------------
+
+0 R vista a la Fiscalía General del Estado.------------ ----- ---------------
+
+FI
+
+días d notificación en Secretaría los martes y jue es de cadaA,ji,~;:j,)),,,,
+
+------~J t, a, e conforrni ad · dispuesto en el Art. 131 del C.P.C.------- ------
+
+~l · trar.----- ----------------- -- ------------- ------- --- ------- ~~ · +..
+
+unghanns
+
+~
+
+.
+
+~\
+
+:"tf-~~\
+
+"'1.f, e9, ,,:,;·~~.-. )" ·1 ·
+
+- ,~ " ,· 1")' ~
+
+· 8* 'i,
+""-"~ "=.:;½
+
+*
+
+~
+
+S,rFu.tmREcTuA.s.l.?t,
+
+J¡ \e,
+
+~; ~(.::~, ;·

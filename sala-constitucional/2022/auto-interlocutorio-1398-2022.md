@@ -1,0 +1,165 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2022-09-16
+number: "1398/2022"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=96296"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Constitucional"
+tipo: "Auto Interlocutorio"
+codigo: 96296
+materia: "Penal"
+caratula: "ACCIÓN DE INCONSTITUCIONALIDAD PROMOVIDA POR DILMA ANTONIA URUNAGA GONZÁLEZ EN LOS AUTOS CARATULADOS: \"DILMA URUNAGA GONÁLEZ SOBRE SUPUESTOS HECHOS PUNIBLES DE MALTRATO, LESIÓN Y AMENAZA\". AÑO 2021 Nº 622.-"
+---
+
+# Auto Interlocutorio N.º 1398/2022 (Sala Constitucional)
+
+ACCIÓN DE INCONSTITUCIONALIDAD PROMOVIDA POR DILMA ANTONIA URUNAGA GONZÁLEZ EN LOS AUTOS CARATULADOS: "DILMA URUNAGA GONÁLEZ SOBRE SUPUESTOS HECHOS PUNIBLES DE MALTRATO, LESIÓN Y AMENAZA". AÑO 2021 Nº 622.-
+
+CORTE
+SUPREMA DE JUSTICIA
+
+ACCIÓN DE INCONSTITUCIONALIDAD PROMOVIDA POR DILMA ANTONIA URUNAGA GONZÁLEZ EN. LOS AUTOS CARATULADOS: "DILMA URUNAGA GONÁLEZ SOBRE SUPUESTOS HECHOS PUNIBLES DE MALTRATO, LESIÓ~ Y AMENAZA". AÑO 2021 Nº 622.---
+
+A.I. Nº ... .1.~.~f?:? ..
+Asunción, 1 (o acción de inconstitucionalidad presentada por la Abg. Dilma Antonia
+
+CONSIDERANDO
+
+QUE, la acción es presentada en contra del fallo del tribunal de apelaciones que rechazó
+
+la recusación formulada por la ahora accionante en contra de la miembro del tribunal de
+
+sentencia unipersonal de Ciudad del Este. Al respecto, manifiesta la recurrente que, el auto
+
+interlocutorio impugnado fue dictado contrariando la norma constitucional que obliga a los
+
+juzgadores a fundamentar sus fallos en la Constitución (art. 256).-------------------------------------
+
+QUE, el Art. 557 del C.P.C. dispone: "Citará (el actor) además la norma, derecho,
+
+exención, garantía o principio constitucional que sostenga haberse infringido, fundando en
+
+términos claros y concretos su petición ... En todos los casos, la Corte examinará previamente si
+
+se hallan satisfechos estos requisitos. En caso contrario, desestimará sin más trámite la
+
+acción".----------------------------------------------------------------------------------------------------------
+
+QUE, el Art. 12 de la Ley Nº 609/95 establece: "No se dará trámite a la demanda que no
+
+precise la norma constitucional afectada, ni justifique la lesián concreta que le ocasion,a la ley,
+
+acto normativo, sentencia definitiva o interlocutoria".
+
+:
+
+_
+
+QUE, efectuado el análisis de la presentación, cabe expresar que para otorgar viabilidad a la acción de inconstitucionalidad, no basta con la sola mención de las garantías constitucionales transgredidas, sino que es necesaria la justificación concreta del daño ocasionadci por la infracción de las mismas. En ese sentido, es preciso que quien arguya conculcaciones. de principios y garantías constitucionales, funde su petición en argumentos sólidos que demuestren irrefutablemente la relación directa e inmediata producida entre las resoluciones impugnadas y las normas c'onstitucionales invocadas, presupuestos del que carece la acción promovida.'-------
+QUE, en el sub examine la accionante se limita a manifestar su discrepancia con la decisión de los Juzgadores -respecto del rechazo de la recusación- sin indicar la conexión con las normas constitucionales supuestamente afectadas. Por lo demás, no se observa un perjuicio o agravio actual irreparable, motivo por el cual no corresponde dar trámite a la pretensión de declaración de nulidad de la resolución judicial atacada de inconstitucional. La sola discrepancia con las decisiones judiciales no amerita en absoluto la viabilidad de la acción de inconstitucionalidad. ----------------------------------------------------------------------------------L -------
+QUE, al no haberse dado cumplimiento a los requisitos exigidos por las disposiciones mencionadas con anterioridad, corresponde el rechazo de la acción sin más trámite.----------------
+POR TANTO, la
+
+CORTE SUPREMA DE JUSTICIA
+SALA CONSTITUCIONAL RESUELVE
+
+TENER por presentada a la recurrente en el carácter invocado y por constituido su
+domicilio en el 1ugar señalado.----------------------------------------------------------------------L------
+
+-1-
+
+'
+
+,
+
+l
+
+11•
+
+;
+
+:
+
+11: ¡
+
+,
+
+1·
+
+i
+
+¡i
+
+1
+
+,
+
+1, '
+
+1 1,,,!
+
+1¡
+f'
+
+ORDENAR 1r'ª agregación de l~s instrumentales presentadas.~-L----------------------------
+
+11'
+
+1
+
+:
+
+1
+
+!1
+
+¡1 1
+11
+
+1
+
+' ,1
+
+1
+
+'1
+
+1
+
+RECHAZJ\~ J "i~ límz¡ne" la acción de inconstitucionalidad I presentada por la Abg. 1
+
+Dilma Antonia Urµ~a'ga <;,onz;~lez, en el ejercicio de sus propios de,re?bos, en contra del A.I. Nº ·
+
+! , 34 de fecha ?5 de ~yz_o_ 'de 2P,2 dictado por el _Tribunal de¡ Apelactones en lo Penal, Prime:ª
+
+1
+
+Sala, de la
+
+pdreellsaenCtiercreusnoshcrr~~~cn10. ¡p--J-u--di-c--ia--l-d--e,-A--l-t-o--P--a-r-a-n--a-,--p-o--r--l~o--s--f~u-n,-d-a-~m:-e-n--1io-i-s--ex--pu--e-s-t-o--s--e-n---e-l-e--x-o--r-d-i-o
+
+J
+
+ANOTAR ,y oti '
+
+-- ------~--1-I· ------ --------------------1
+
+Ante mí:
+
+·/
+
+i
+
+'; ¡
+
+i D1•. ,~/fr º" íos Ojeda
+
+. lf.RETES ¡¡r Ministro
+
+rus O 1
+
+.1
+
+--- '!
+
+'

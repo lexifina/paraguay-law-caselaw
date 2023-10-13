@@ -1,0 +1,103 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2023-10-13
+number: "798/2023"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=100885"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Civil"
+tipo: "Auto Interlocutorio"
+codigo: 100885
+materia: "Civil y Comercial"
+resultado: "Declarar operada la caducidad"
+caratula: "JUICIO: \"GLADYS CONCEPCIÓN RIVAROLA C/ MANUELA DELVALLE S/ INDEMNIZACIÓN DE DAÑOS Y PERJUICIOS\"."
+---
+
+# Auto Interlocutorio N.º 798/2023 (Sala Civil)
+
+JUICIO: "GLADYS CONCEPCIÓN RIVAROLA C/ MANUELA DELVALLE S/ INDEMNIZACIÓN DE DAÑOS Y PERJUICIOS".
+
+CORTE SUPREMA mJUSTICIA
+
+JUICIO: "GLADYS CONCEPCIÓN RIVAROLA C/ MANUELA DELVALLE S/ INDEMNIZACIÓN DE DAÑOS Y PERJUICIOS".-------------------
+
+·iqi A. I. N-o .............•.
+
+Asunción, ,Á~ de QLW'O re
+
+del 2.023.-
+
+VISTOS: Los Recursos de Apelación y Nulidad
+
+Abogada Elfidia Giménez, contra el Auto
+
+Número 277, con fecha 22 de Septiembre del
+
+dictado por el Tribunal de Apelación en lo Civil,
+
+Laboral y Penal, de la Circunscripción Judicial
+
+informe del Actuario obrante a f. 59, y;-------
+
+C O NS ID ERANDO:
+
+Que, de las constancias del Juicio y del informe del
+
+Secretario Judicial (f. 59) se advierte que la última
+
+actuación procesal que impulsó la Instancia Recursiva y de la
+
+cual existe constancia en el expediente es la Providencia de
+
+fecha 25 de Noviembre del 2.022, que obra a f. 58 de autos.-
+
+El Artículo 172 del Código Procesal Civil, en lo
+
+pertinente, establece: "Se operará la caducidad de la
+
+instancia en toda clase de juicios, cuando no se instare su
+
+curso dentro del plazo de seis meses".----------------------
+
+En este sentido, en el caso de autos se advierte que
+
+desde el dictado de la Providencia de fecha 25 de Noviembre
+
+del 2.022 hasta la fecha, ha transcurrido un plazo superior a
+
+seis meses para que opere la Caducidad de Instancia, sin que
+
+la Parte recurrente cumpliera acto procesal alguno capaz de
+
+instar el curso del proceso.--------------------------------
+
+Por lo tanto, corresponde declarar -de oficio-
+
+operada la Caducidad de Instancia Recursiva, de conformidad
+
+con lo dispuesto en los Artículos 172 y 175 del Código Procesal
+
+Civil e imponer las Costas al apelante, conforme lo dispone
+
+el Artículo 200 del citado Código de Forma.-----------------
+
+Por tanto, la Excelentísima;
+
+CORTE SUPREMA DE JUSTICIA
+
+SALA CIVIL Y COMERCIAL
+
+RESUELVE:
+
+DECLARAR OPERADA LA CADUCIDAD de la instancia
+
+recursiva en este Juicio por haber transcurrido el término
+
+prescripto en el Artículo 172 del Código Procesal Civil.----
+
+IMPONER hubi
+
+al apelante.----------------------origen para lo
+
+Ante mí:
+
+" .-'

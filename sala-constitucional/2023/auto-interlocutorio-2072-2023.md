@@ -1,0 +1,59 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2023-12-18
+number: "2072/2023"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=102074"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Constitucional"
+tipo: "Auto Interlocutorio"
+codigo: 102074
+materia: "Constitucional"
+resultado: "No Hace Lugar"
+caratula: "ACCIÓN DE INCONSTITUCIONALIDAD PROMOVIDA POR LUCIO RAFAEL MARTINEZ MEDINA C/ ART. 1 ° DE LA LEY 4252 DE FECHA 29 DE DICIEMBRE DE 2020, QUE MODIFICA LOS AR TS. 3°, 9° Y 10° DE LA LEY Nº 2345/2003\".- N° 1187 AÑO 2023.-"
+---
+
+# Auto Interlocutorio N.º 2072/2023 (Sala Constitucional)
+
+ACCIÓN DE INCONSTITUCIONALIDAD PROMOVIDA POR LUCIO RAFAEL MARTINEZ MEDINA C/ ART. 1 ° DE LA LEY 4252 DE FECHA 29 DE DICIEMBRE DE 2020, QUE MODIFICA LOS AR TS. 3°, 9° Y 10° DE LA LEY Nº 2345/2003".- N° 1187 AÑO 2023.-
+
+ACCIÓN DE INCONSTITUCIO NALID AD PROM OVID A POR LUCIO RA FAEL MA RTINEZ M EDI NA C/ ART. 1 ° DE LA LEY 4252 DE FECHA 29 DE DI CIEM BRE DE 2020, QUE M ODI FICA LOS AR TS. 3°, 9° Y 10 ° DE LA LEY Nº 2345/2003".- N° 1187 AÑO 2023.-
+
+~ .~,:,:,_ ·"'';.S' ~
+
+~~
+
+v·
+
+,\\,'
+
+A.I. Nº: ....1.Q}.7:,.... Asunción, 1<2, de J-;c,; e lfV\ brt
+
+de 202._) .-
+
+1.,~ _:..YlSTO: :::E. pedido de suspensión de efectos formulado por el señor LUCIO RAFAEL . , R;J;INEZ M· NA, por derecho propio y bajo patrocinio de Abogado GUSTAVO CESPEDES
+DUARTE, ?-€'~,rtículo 1 º de la Ley 4252, de fecha 29 de diciembre de 2.010, que modifica los
+e ·.1rH ~los''~~º y 10 de la Ley 2345 /2003 "DE REFORMA Y SOSTENIBILIDAD DE LA CAJA " m AL~1$)-STEMA DE JUBILACIONES Y PENSIONES DEL SECTOR PUBLICO", y--------------------
+
+C O N S I D E R A N D O:. A su turno el Ministro Cesar Diésel Junghanns, dijo: Que, el mencionado recurrente en el escrito de promoción de la acción solicita la suspensión de efectos del acto normativo atacado de inconstitucional en base a lo dispuesto en el art. 553 del Código Procesal Civil.---------------··---Que, el Artículo 553 del C.P.C., dispone que: "la interposición de la demanda no suspende los efectos de la ley, decreto, reglamento, acto normativo o disposición impugnada salvo cuando la Corte Suprema así lo dispusiere, a petición de parte, porque su cumplimiento podría ocasionar al reclamante un perjuicio irreparable. Dicha resolución se dictará de inmediato y sin substanciación". Que, en estas condiciones y estando cumplidos los requisitos exigidos por el Art. 553 citado, procede hacer lugar a lo solicitado.-------------------------------------------------------------------A su turno el Ministro Víctor Ríos, dijo: Considero que en el presente caso no se evidencia peligro en la demora, ni que la aplicación de la norma atacada pueda ocasionar perjuicio irreparable al accionante.----------------------------------------------------------------------------Por lo que no estando cumplidos los requisitos exigidos en el Artículo 553 del C.P.C., voto por el rechazo de la medida solicitada. Es mi voto.----------------------------------------------------------------------A su turno el Ministro Gustavo Santander, dijo: En relación al presente caso, y, habiendo emitido mi voto por el rechazo in limine de la mencionada acción de inconstitucionalidad, considero que no corresponde la medida de suspensión de efectos solicitada. ES MI VOTO.---------
+
+POR TANTO, la
+
+CORTE SUPREMA DE JUSTICIA SALA CONSTITUCIONAL RESUELVE:
+
+NO HACER LUGAR a la suspensión de efectos de las disposiciones del Artículo 1 º de la
+
+Ley 4252, de fecha 29 de diciembre de 2.010, que modifica los Artículos 3º, 9º y 10 la Ley
+
+2345/2003 "DE REFORMA Y SOSTENIBILIDAD DE LA CAJA FISCAL, SI EM DE
+
+JUBILACIONES Y PENSIONES DEL SECTOR PUBLICO"; en relación a la parte a cionan , el
+
+señor LUCIO RAFAEL MARTINEZ MEDINA, hasta tanto sea resuelta la prese e acció de
+
+9§~~=;~: inconstitucionalidad plant ada.--·--ANOTAR y notifl'f;~~;;
+
+./
+
+1 Junghanns
+
+Ministro

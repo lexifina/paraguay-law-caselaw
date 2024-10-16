@@ -1,0 +1,37 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2024-10-16
+number: "810/2024"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=109073"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Civil"
+tipo: "Auto Interlocutorio"
+codigo: 109073
+materia: "Civil y Comercial"
+resultado: "Declarar Inoficioso"
+caratula: "JUICIO: “RECURSO DE QUEJA POR RETARDO DE JUSTICIA: ADRIAN MANUEL SALDIVAR VAZQUEZ C/ ROBERT WILLIAM COLMAN GONZALEZ S/ EJECUCIÓN HIPOTECARIA”. N° 237 – AÑO 2020.-"
+---
+
+# Auto Interlocutorio N.º 810/2024 (Sala Civil)
+
+JUICIO: “RECURSO DE QUEJA POR RETARDO DE JUSTICIA: ADRIAN MANUEL SALDIVAR VAZQUEZ C/ ROBERT WILLIAM COLMAN GONZALEZ S/ EJECUCIÓN HIPOTECARIA”. N° 237 – AÑO 2020.-
+
+JUICIO: “RECURSO DE QUEJA POR RETARDO DE JUSTICIA: ADRIAN MANUEL SALDIVAR VAZQUEZ C/ ROBERT WILLIAM COLMAN GONZALEZ S/ EJECUCIÓN HIPOTECARIA”. N° 237 – AÑO 2020.-
+A.I.
+Y VISTOS: El Recurso de Queja por retardo de Justicia interpuesto por el Abg. José Daniel Alarcón, las demás constancias, y;
+C O N S I D E R A N D O: El citado Profesional del Foro presentó Recurso de Queja por retardo de Justicia, en los términos del escrito de interposición. Manifestó: “…Que ante dicho TRIBUNAL se tramitan los autos supra- indicados, en donde intervenimos como parte actora, y ha transcurrido en exceso el plazo establecido en el Art. 162 inc. C del Código Procesal Civil para el pronunciamiento de la resolución correspondiente, desde el llamado de “autos para resolver” de fecha 07 de JULIO de 2023 por lo que nos hemos visto en la obligación de urgir en reiteradas ocasiones (TRES URGIMIENTOS) al TRIBUNAL el pronunciamiento de la Resolución de rigor, sin que hasta la fecha se haya expedido…”.Ante la interposición del mencionado Recurso, se dictó la Providencia con fecha 01 de Julio del 2.024, que ordenó se libre Oficio al Tribunal de Apelación en lo Civil y Comercial, Sexta Sala de la Capital, a fin que informe la situación procesal en que se encuentra el Expediente caratulado: “ADRIAN MANUEL SALDIVAR VAZQUEZ C/ ROBERT WILLIAM COLMAN GONZALEZ S/ EJECUCIÓN HIPOTECARIA”.El Tribunal elevó el informe correspondiente y manifestó que dictó el Acuerdo y Sentencia N° 31, con fecha 14 de Junio del 2.024, en el que resolvió lo incoado por el aquí quejoso.En las condiciones apuntadas, corresponde declarar inoficioso el estudio del Recurso de Queja por retardo de Justicia planteado, ya que ha desaparecido el motivo que dio lugar a la formación del Expediente, por lo que carece de objeto la tramitación del mismo. -
+Para conocer la validez del documento,
+verifique aquí.
+
+POR TANTO, la Excelentísima; CORTE SUPREMA DE JUSTICIA SALA CIVIL Y COMERCIAL R E S U E L V E:
+DECLARAR INOFICIOSO el estudio del Recurso de queja por retardo de Justicia interpuesto por el Abogado José Daniel Alarcón, contra el Tribunal de Apelación en lo Civil y Comercial, Sexta Sala de la Capital.-
+REGISTRAR, y conservar en el gestor documental del Poder Judicial, en los términos del artículo 66 de la Ley N° 6822/2021 y la Acordada N° 1108/2016, dictada por la Excma. Corte Suprema de Justicia.-
+
+Para conocer la validez del documento,
+verifique aquí.
+
+Firmado digitalmente por: ALBERTO JOAQUIN MARTINEZ SIMON (MINISTRO/A)
+
+Firmado digitalmente por: CESAR ANTONIO GARAY ZUCCOLILLO (MINISTRO/A)
+
+Firmado digitalmente por: EUGENIO JIMENEZ ROLON (MINISTRO/A) Asunción, 16 de octubre de 2024 con Nro. A.I.: 810 D.

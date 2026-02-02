@@ -1,0 +1,40 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2026-02-02
+number: "12/2026"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=117921"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Sala Civil"
+tipo: "Auto Interlocutorio"
+codigo: 117921
+materia: "Civil y Comercial"
+resultado: "No Hace Lugar"
+caratula: "JUICIO: “RECURSO DE QUEJA POR DENEGACION DE RECURSO: OSMAR BAUMGRATZ S/ SUCESIÓN INTESTADA”. EXP. ? 76/2022.-"
+---
+
+# Auto Interlocutorio N.º 12/2026 (Sala Civil)
+
+JUICIO: “RECURSO DE QUEJA POR DENEGACION DE RECURSO: OSMAR BAUMGRATZ S/ SUCESIÓN INTESTADA”. EXP. ? 76/2022.-
+
+JUICIO: “RECURSO DE QUEJA POR DENEGACION DE RECURSO: OSMAR BAUMGRATZ S/ SUCESIÓN INTESTADA”. EXP. № 76/2022.-
+
+Para conocer la validez del documento,
+verifique aquí.
+
+A.I. Y VISTOS: El Recurso de queja por apelación denegada interpuesto por la Abogada María Nicol Fernández Sosa, contra el A.I. № 372, con fecha 6 de Octubre del 2.025, dictado por el Tribunal el Apelación en lo Civil, Comercial, Laboral, Penal, de la Niñez y la Adolescencia, Circunscripción Judicial Canindeyú, las demás constancias, y;-
+C O N S I D E R A N D O: Por la mencionada Resolución, el Tribunal denegó los Recursos de Apelación y Nulidad interpuestos por la Abogada María Nicol Fernández Sosa, contra el Auto Interlocutorio № 359, con fecha 25 de Setiembre del 2.025, dictado por el mismo Tribunal.El Auto Interlocutorio № 359, con fecha 25 de Setiembre del 2.025, resolvió: “…1- HACER LUGAR, al recurso de apelación interpuesto por el Abg. Diogenes Leonardi Arrua, contra el A.I. Nº 287 del 15 de julio del 2025, dictado en los autos de referencia, en consecuencia, ROVOCAR, en todas sus el fallo impugnado, y RETASAR, los honorarios profesionales del PERITO, LIC. CARLOS APONTE, por los trabajos realizados en los autos: "INCIDENTE DE REGULACIÓN DE HONORARIOS PROFESIONALES, DEL ABOGADO FIDEL WALTER CARDOZO AMARILLA, en los autos: “OSMAR BAUMGRATZ S/ SUCESIÓN INTESTADA”, dejándolos en GUARANIES CINCUENTA Y SIETE MILLONES CUATROCIENTOS CINCUENTA Y DOS MIL SETECIENTOS TREINTA, (GS. 57.452.730), más los impuestos debidos, por los motivos expuestos en el exordio de la presente resolución. - 2- IMPONER, las COSTAS en el orden causado, por los motivos expuestos en el exordio de la presente resolución. 3- ANOTAR…”.El Artículo 403 del Código Procesal Civil establece: “El Recurso de Apelación ante la Corte Suprema de Justicia se concederá contra la Sentencia Definitiva del Tribunal de Apelación que revoque o modifique la de Primera Instancia. En este último caso, será materia de recurso solo lo que hubiere sido objeto de modificación y dentro del límite de lo modificado. Contra las sentencias recaídas en los procesos ejecutivos, posesorios y, en general, en aquellos que admiten un juicio posterior, no se da este recurso. Procederá también contra las resoluciones originarias del Tribunal de Apelación que causen gravamen irreparable o decidan incidente”.-
+
+De conformidad a este precepto legal los Recursos de Apelación y Nulidad interpuestos contra el Auto Interlocutorio № 359, con fecha 25 de Setiembre del 2.025, no son viables ante el más alto Tribunal, ya que no se trata de Sentencia Definitiva del Ad-quem que revocó o modificó de la Primera Instancia ni de Fallo originario allí; sino de Auto Interlocutorio que revisó Resolución de Primera Instancia, estudiando de esta manera la misma en grado de apelación, retasando Honorarios de la Instancia anterior.-
+En estas condiciones, por las motivaciones mencionadas, no cabe más que rechazar el Recurso de queja por apelación denegada interpuesto.-
+POR TANTO, fundada en las motivaciones precedentes, la Excelentísima;
+CORTE SUPREMA DE JUSTICIA SALA CIVIL Y COMERCIAL
+R E S U E L V E: NO HACER LUGAR al Recurso de queja por apelación denegada interpuesto por la Abogada María Nicol Fernández Sosa, contra el A.I. № 372, con fecha 6 de Octubre del 2.025, dictado por el Tribunal el Apelación en lo Civil, Comercial, Laboral, Penal, de la Niñez y la Adolescencia, Circunscripción Judicial Canindeyú.REGISTRAR, y conservar en el gestor documental del Poder Judicial, en los términos del artículo 66 de la Ley N° 6822/2021 y la Acordada N° 1108/2016, dictada por la Excma. Corte Suprema de Justicia.-
+
+Para conocer la validez del documento,
+verifique aquí.
+
+Firmado digitalmente por: CESAR ANTONIO GARAY ZUCCOLILLO (MINISTRO/A)
+
+Firmado digitalmente por: EUGENIO JIMENEZ ROLON (MINISTRO/A)
+
+Firmado digitalmente por: ALBERTO JOAQUIN MARTINEZ SIMON (MINISTRO/A) Asunción, 2 de febrero de 2026 con Nro. A.I.: 12 D.

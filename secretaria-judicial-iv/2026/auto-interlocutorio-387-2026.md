@@ -1,0 +1,86 @@
+---
+court: "Corte Suprema de Justicia del Paraguay"
+date: 2026-11-24
+number: "387/2026"
+url: "https://www.csj.gov.py/jurisprudencia/home/DocumentoJurisprudencia?codigo=125908"
+source: "Corte Suprema de Justicia del Paraguay, Sistema de Información de la Jurisprudencia (www.csj.gov.py/jurisprudencia)"
+sala: "Secretaria judicial iv"
+tipo: "Auto Interlocutorio"
+codigo: 125908
+materia: "Administrativa"
+resultado: "No Hace Lugar"
+caratula: "Expediente: “META PLATFORMS INC. C/ RESOLUCIÓN N° 345 DE FECHA 31 DE MAYO DE 2024 Y OTRA, DICTADAS POR LA DIRECCIÓN NACIONAL DE LA PROPIEDAD INTELECTUAL”.-"
+---
+
+# Auto Interlocutorio N.º 387/2026 (Secretaria judicial iv)
+
+Expediente: “META PLATFORMS INC. C/ RESOLUCIÓN N° 345 DE FECHA 31 DE MAYO DE 2024 Y OTRA, DICTADAS POR LA DIRECCIÓN NACIONAL DE LA PROPIEDAD INTELECTUAL”.-
+
+Expediente: “META PLATFORMS INC. C/ RESOLUCIÓN N° 345 DE FECHA 31 DE MAYO DE 2024 Y OTRA, DICTADAS POR LA DIRECCIÓN NACIONAL DE LA PROPIEDAD INTELECTUAL”.-
+AUTO INTERLOCUTORIO
+VISTOS: Los recursos de apelación y nulidad interpuestos por el abogado HUGO T. BERKEMEYER, en representación de la parte actora, en contra del A.I. N° 161 del 15 de abril de 2025, dictado por el Tribunal de Cuentas, Primera Sala, y;-
+C O N S I D E R A N D O:
+A SU TURNO EL MINISTRO BENITEZ RIERA, DIJO: Que, por la referida resolución, el Tribunal resolvió: “1- HACER LUGAR a la Intervención de Tercero del señor Verlin Gale Ray Jr. en carácter de listisconsorte o codemandado de la Dirección Nacional de la Propiedad Intelectual, conforme a los fundamentos esgrimidos en la presente resolución. 2- COSTAS por su orden, conforme al Art. 193 del CPC. 3- NOTIFICAR ELECTRÓNICAMENTE, conforme al Art. 102 de la Ley N° 6822/2021. 4.- REGISTRAR y conservar en el gestor documental del Poder Judicial, en los términos del Art. 66 de la Ley N° 6822/2021 y la Acordada N° 1108/2016, dictada por la Excma. Corte Suprema de Justicia”.-
+RECURSO DE NULIDAD: En cuanto al Recurso de Nulidad, se verifica que los recurrentes no han fundamentado el mismo en forma específica. Por otro lado, no se observan en la resolución recurrida vicios o defectos que tengan la suficiente entidad para declarar de oficio su nulidad, en los términos autorizados por los Arts. 113 y 404 del Código Procesal Civil. Por tanto, corresponde declarar desierto el presente recurso.-
+RECURSO DE APELACIÓN: El abogado HUGO T. BERKEMEYER, expresó agravios respecto de la resolución impugnada. Manifestó que el señor Verlin Gale Ray Jr. no puede revestir el carácter de litisconsorte autónomo, sino de simple coadyuvante accesorio. Agregó que pretender lo contrario implicaría desnaturalizar la figura procesal del tercero coadyuvante, generando un indebido desplazamiento del rol central que la ley y la jurisprudencia reconocen exclusivamente a la Administración en los procesos contenciosoadministrativos. Finalizó solicitando se dicte resolución revocando el fallo recurrido, y, en consecuencia, se otorgue la intervención en carácter de tercero Coadyuvante al Sr. Verlin Gale Ray Jr.-
+Posteriormente, la Abg. CATALINA DAVALOS, en representación del señor VERLIN GALE RAY JR, contestó el pertinente traslado que se le ha corrido, indicando que corresponde revestir a su parte el carácter de litisconsorte, teniendo en cuenta el interés jurídico directo, personal y legítimo del señor Verlin Gale Ray Jr., en relación con las
+Para conocer la validez del documento,
+verifique aquí.
+
+resoluciones dictadas por la Dirección Nacional de Propiedad Intelectual (DINAPI), las cuales inciden de manera directa sobre sus derechos patrimoniales. Finaliza, solicitando el rechazo de la apelación y confirmando el AI Nº 161 de fecha 15 de abril de 2025, admitiendo la intervención de su representante como litisconsorte en el presente litigio.-
+Asimismo, el Abg. FRANCISCO ALVARENGA, en representación de la DIRECCIÓN NACIONAL DE PROPIEDAD INTELECTUAL (DINAPI), contestó el pertinente traslado que se le ha corrido, manifestando que su parte no objeta la naturaleza de la intervención como tercero que el a quo concedió al Sr. Verlin Gale Ray Jr. en el proceso, sino que la misma contradice a las providencias del 26 de noviembre de 2024 y del 27 de diciembre de 2024, dictadas por el a quo, así como el sentido de la intervención solicitada por la Abg. CATALINA DÁVALOS.
+Entrando a analizar la cuestión planteada, se observa que el problema radica en determinar si la intervención del tercero en estos autos, fue resuelta correctamente -o no-por el Tribunal de Cuentas, Primera Sala.Revisadas las constancias de autos, surge que la parte actora, en su escrito inicial de demanda, solicitó que el señor Verlin Gale Ray Jr., propietario de las marcas META SPORTS, META KIDS, EPIC by META SPORTS y META SPORTS FOR WOMEN, sea citado al proceso, en carácter de tercero coadyuvante. Sustanciado el procedimiento de intervención de tercero, el Tribunal de Cuentas, en virtud al A.I. Nº 161 de fecha 15 de abril de 2025, hizo lugar al pedido, dando intervención al señor Verlin Gale Ray Jr., como tercero litisconsorte.-
+Ante esta situación, a criterio del Tribunal de Cuentas, Primera Sala, el señor Verlin Gale Ray Jr. posee un derecho subjetivo y autónomo que está reconocido por el acto administrativo impugnado, por lo que su intervención en el presente proceso es autónoma y necesaria.En definitiva, no existe discusión entre las partes, respecto a que el tercero citado, tiene un interés legítimo en estos autos. Como se mencionó, la misma parte actora solicitó su citación. Ahora bien, el punto discutido refiere a que el Tribunal de Cuentas, otorgó el carácter de tercero litisconsorte, y no así el carácter de coadyuvante, “adhesivo” o “accesorio” que había solicitado la parte actora. -
+En esta inteligencia, el artículo 78 del Código Procesal Civil, dispone: “Intervención coadyuvante. El tercero coadyuvante se reputa una misma parte con aquel a quien ayuda, debiendo tomar el proceso en el estado en que se hallare. No puede hacer retroceder ni suspender su curso, ni alegar ni probar lo que estuviere prohibido en el principal”.-
+Tanto la Doctrina como la Jurisprudencia ha clasificado la intervención coadyuvante de un tercero, que es aquella en la cual se apoya la pretensión de una de las partes originarias (demandante o demandado), en simple o accesoria y en litisconsorcial o autónoma; en la
+Para conocer la validez del documento,
+verifique aquí.
+
+Expediente: “META PLATFORMS INC. C/ RESOLUCIÓN N° 345 DE FECHA 31 DE MAYO DE 2024 Y OTRA, DICTADAS POR LA DIRECCIÓN NACIONAL DE LA PROPIEDAD INTELECTUAL”.-
+primera, el tercero hace valer un derecho conexo al de una de las partes originarias, apoyándola, pero sin autonomía de actuación ya que la suya se halla subordinada a la de la parte a quien coadyuva y, en la segunda, el tercero invoca un derecho propio frente a alguna de las partes originarias, actuando como litisconsorte de la parte a quien se adhiere con la consiguiente autonomía de actuación, pues la sentencia que se dicte en el marco de la causa, haya intervenido o no como tercero, lo afectará directamente.-
+Fenochietto y Arazi sostienen que el tercero adherente es sujeto del proceso, pero no de la pretensión deducida en él; su posición está subordinada a la actuación de la parte principal a la que se adhiere. Asimismo, afirman que éste carece de facultades para obrar en contraposición a la parte originaria, a pesar de que puede desplegar toda actividad coherente con la actitud de ella. “Es consecuencia de ello: a) Que el interviniente no puede oponer excepciones materiales o procesales que le sean personales. b) Que no puede celebrar ningún negocio jurídico sobre la causa (transacción, conciliación) ni allanarse, ni desistir. c) Que no puede actuar contra la voluntad expresa o implícita de la parte a la que se adhiere (…) De lo cual se infiere que el tercero no está legitimado para interponer recurso de apelación, a menos que se trate, precisamente, de la providencia que le niega tal carácter, o de lo relativo a las costas que a él se le han impuesto (…)” (Código Procesal Civil y Comercial de la Nación, T. I, Editorial Astrea, Buenos Aires, 1987, p. 332/333).
+A su vez, el tercero que actúa como litisconsorte de la parte principal tiene autonomía de gestión procesal, está habilitado para oponer defensas y proponer diligencias probatorias, es decir, asume el carácter de “parte” con las facultades inherentes (Fenochietto y Arazi, op. cit, p. 334).-
+Por lo demás, la determinación del carácter de la intervención, ya sea como coadyuvante adhesivo o litisconsorcial, no se encuentra supeditada a la denominación que le atribuya quien la promueve ni al hecho de que la citación haya sido solicitada por una de las partes o dispuesta de oficio por el Tribunal, sino que debe establecerse atendiendo a la naturaleza del interés jurídico involucrado.-
+En el caso de autos, las resoluciones impugnadas por la actora declararon procedente la oposición del Sr. Verlin Gale Ray Jr., contra la firma Meta Platforms respecto al registro de la marca Meta Pay, clase 9. En ese contexto, la pretensión revocatoria formulada en la presente acción contencioso-administrativa afecta directamente la esfera jurídica de la firma oponente, quien ostenta derechos subjetivos derivados de la titularidad de varias marcas debidamente registradas. Por consiguiente, su interés procesal es propio y directo, y no puede ser calificado como un interés simplemente reflejo o subordinado al de la administración demandada.-
+Para conocer la validez del documento,
+verifique aquí.
+
+Por lo expuesto, esta Magistratura considera que otorgar al tercero citado, el carácter de coadyuvante “adherente o accesorio”, tal cual lo solicita la parte actora, no le daría la posibilidad efectiva de defender sus derechos. Ante esta situación, resulta acertada la decisión del Tribunal de Cuentas, por tanto, corresponde dar intervención al señor Verlin Gale Ray Jr. como tercero litisconsorte, con los alcances propios de dicha intervención, pudiendo oponer las defensas a las que se considere con derecho, desplegar actividad probatoria y utilizar los mismos resortes procesales disponibles tanto para la parte actora como para la demandada.-
+En consecuencia, corresponde confirmar el A.I. Nº 161 de fecha 15 de abril de 2025, dictado por el Tribunal de Cuentas, Primera Sala. Respecto a las costas, esta Magistratura considera que existen elementos suficientes para imponerlas en el orden causado, de conformidad al artículo 193 del C.P.C., en atención a que la apelante pudo haberse creído con razón fundada para litigar y la interpretación efectuada en autos por la complejidad de la cuestión debatida. Es mi voto.-
+A SU TURNO EL MINISTRO RAMIREZ CANDIA, DIJO: En cuanto al Recurso de Nulidad: Me adhiero al voto del Ministro Preopinante, Dr. Luis María Benítez Riera, en el sentido de DECLARAR DESIERTO el referido recurso, por los mismos fundamentos.-
+En cuanto al Recurso de Apelación: Disiento del voto del Dr. Luis María Benítez Riera, por las consideraciones expuestas a continuación: La cuestión a determinar en esta instancia recursiva es si la decisión del Tribunal de Cuentas, Primera Sala, de hacer lugar a la intervención de tercero del Sr. Verlin Gale Ray Jr. en carácter de litisconsorte o codemandado de la DINAPI, se halla ajustada a la legalidad.-
+A tal efecto, cabe indicar, en primer lugar, que la decisión del colegiado, con base en lo dispuesto en el art. 76 del C.P.C., se apoya en el argumento de que el fallo que resuelva el presente juicio terminará afectando directamente el derecho del Sr. Verlin Gale Ray Jr., quien ha participado activamente en el procedimiento administrativo que originó el acto administrativo impugnado.-
+El recurrente, Abg. Hugo T. Berkemeyer, representante convencional de la firma META PLATFORMS INC. (parte actora), refuta la postura del Tribunal de Cuentas, pues considera que la intervención del Sr. Verlin Gale Ray. debe darse en carácter de tercero coadyuvante adhesivo o accesorio, con base en lo establecido en el art. 78 del C.P.C., y no como litisconsorte.-
+Así, con relación al pedido de intervención, se debe considerar lo dispuesto en el art. 76 del C.P.C., que señala: “Intervención voluntaria. Los que sin ser parte en un proceso tuvieren en él un interés legítimo, podrán intervenir, en el mismo, cualquiera fuese el estado y la instancia en que se encontrare”. En cuanto a la intervención como tercero coadyuvante, el art. 78 dispone: “El tercero coadyuvante se reputa una misma parte con aquel a quien
+Para conocer la validez del documento,
+verifique aquí.
+
+Expediente: “META PLATFORMS INC. C/ RESOLUCIÓN N° 345 DE FECHA 31 DE MAYO DE 2024 Y OTRA, DICTADAS POR LA DIRECCIÓN NACIONAL DE LA PROPIEDAD INTELECTUAL”.-
+ayuda, debiendo tomar el proceso en el estado en que se hallare…”, mientras que el art. 79 prevé la figura de la intervención excluyente que suspende el curso del juicio.–
+De la lectura de los artículos citados se desprende que la intervención de un tercero en la relación procesal, que fuera realizada en forma voluntaria por considerar que se tiene un interés legítimo, puede darse como intervención coadyuvante o intervención excluyente. En el caso de la intervención como tercero coadyuvante, este puede intervenir en el juicio en el estado en que encontrare, no puede suspender el proceso y se reputa una misma parte con aquel a quien ayuda, mientras que, en el caso de la intervención excluyente, esta puede suspender el curso del juicio hasta quedar en el mismo estado.-
+Estas formas de intervención fueron previstas en la norma procesal –en principiopara los juicios del ámbito civil, en este caso, por el objeto mismo del proceso contencioso administrativo (verificar la regularidad de un acto administrativo), la intervención de un tercero (particular) se puede dar como COADYUVANTE de la parte demandada (Entidad Pública), debiendo tomar intervención en el estado en que se encontrare el juicio.-
+En el presente caso, corresponde otorgar la intervención como tercero coadyuvante (de la parte demandada) al señor Verlin Gale Ray Jr., al tener interés legítimo, pudiendo verse afectado en sus derechos, considerando que la demanda va dirigida contra los actos administrativos individualizados como Resolución Nro. 568 de fecha 17 de agosto de 2023, dictada por la Directora Interina de la Dirección de Asuntos Marcarios Litigiosos, y la Resolución Nro. 345 de fecha 31 de mayo de 2024, dictada por la Directora General Interina de la Propiedad Industrial, y, lo que se pudiera decidir en este proceso podría alterar el derecho que el tercero manifiesta.-
+De esta forma, hallándose cumplidos los presupuestos para la intervención del señor Verlin Gale Ray Jr., es decir, al existir un proceso pendiente sustanciándose ante el órgano jurisdiccional, siendo el interviniente un tercero en la relación procesal, que tiene demostrado el interés jurídico en la cuestión debatida en el proceso y su pretensión es conexa al objeto y la causa, por lo que puede ser sustanciada y resuelta conjuntamente con las pretensiones de la partes originales, finalmente, teniendo en cuenta que el tercero puede tomar intervención en el proceso cualquiera fuere el estado y la instancia en que se encontrare, no existiendo en esta instancia oposición a la intervención por parte de la demandada – Dirección Nacional de la Propiedad Intelectual – DINAPI-, corresponde HACER LUGAR al recurso de apelación interpuesto por el Abg. HUGO T. BERKEMEYER, en representación de la firma META PLATFORMS INC. (parte actora), y, en consecuencia, REVOCAR PARCIALMENTE el A.I. Nro. 161 de fecha 15 de abril de 2025, dictado por el Tribunal de Cuentas, Primera Sala,
+Para conocer la validez del documento,
+verifique aquí.
+
+en el sentido de otorgar intervención al señor Verlin Gale Ray Jr. en carácter de tercero coadyuvante.-
+En cuanto a las costas, corresponde imponerlas a la parte perdidosa, de conformidad a lo dispuesto en el art. 203 inc. b) del C.P.C. Es mi voto.-
+A SU TURNO LA MINISTRA LLANES OCAMPOS, DIJO: A LA PRIMERA CUESTIÓN PLANTEADA: Me adhiero al sentido del voto del ministro preopinante, por compartir los mismos fundamentos y como consecuencia corresponde declarar desierto el recurso.-
+A LA SEGUNDA CUESTIÓN LA PLANTEADA: Me adhiero al voto del Ministro preopinante, por compartir los mismos fundamentos. –
+Por tanto, y de conformidad con lo precedentemente expuesto, y las disposiciones legales referidas, la Excma.;.-
+CORTE SUPREMA DE JUSTICIA
+SALA PENAL
+RESUELVE:
+1. DECLARAR DESIERTO el Recurso de Nulidad interpuesto por la parte apelante.-
+2. NO HACER LUGAR al recurso de apelación interpuesto contra el A.I. Nº 161 de fecha 15 de abril de 2025, dictado por el Tribunal de Cuentas, Primera Sala, por los fundamentos expuestos en el considerando. En consecuencia, CONFIRMAR la resolución apelada.-
+3. IMPONER LAS COSTAS en el orden causado.4. ANOTAR y registrar.-
+
+Para conocer la validez del documento,
+verifique aquí.
+
+Firmado digitalmente por: LUIS MARIA BENITEZ RIERA (MINISTRO/A)
+
+Firmado digitalmente por: MANUEL DEJESUS RAMIREZ CANDIA (MINISTRO/A)
+
+Firmado digitalmente por: MARIA CAROLINA LLANES OCAMPOS (MINISTRO/A) Asunción, 24 de noviembre de 2026 con Nro. A.I.: 387 D.

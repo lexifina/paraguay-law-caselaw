@@ -1,0 +1,1 @@
+Built by Lexifina's pycaselaw scripts: fetch.py reads the Corte Suprema de Justicia's register (www.csj.gov.py/jurisprudencia, Jurisprudencias/GetData) and the text of each published decision document (DocumentoJurisprudencia); build.py writes one file and one commit per decision in date order and leaves out protected cases.

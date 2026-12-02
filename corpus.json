@@ -1,0 +1,11 @@
+{
+  "path": "paraguay/national/caselaw",
+  "name": "Paraguay: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "py/national/caselaw",
+  "coverage": "59,019 decisions of the Corte Suprema de Justicia, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
